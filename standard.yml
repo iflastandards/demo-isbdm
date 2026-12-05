@@ -82,12 +82,15 @@ feedback:
 # Linked data, generated from the pages by tools/rdf.mjs. All ISBDM URIs are provisional
 # until the ISBD Review Group agrees them (decision of 2 December 2026).
 rdf:
-  version: 0.1.0
+  version: 0.1.1
   language: en
   note: Demonstration. Generated from the Markdown of ISBD for Manifestation (September 2025). The URIs are provisional until the ISBD Review Group agrees them.
   elementNote: Provisional URI.
   conceptNote: Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own.
   values: http://iflastandards.info/ns/isbdm/values/
+  # The JSON-LD names its context documents here. The demonstration's linked data is never
+  # loaded into the namespace server (decision of 2 December 2026), so they are served with the site.
+  contexts: https://iflastandards.github.io/demo-isbdm/2025-09/en/isbdm/downloads/Contexts/
   prefixes:
     lrmer: http://iflastandards.info/ns/lrm/lrmer/
     isbdmv: http://iflastandards.info/ns/isbdm/values/

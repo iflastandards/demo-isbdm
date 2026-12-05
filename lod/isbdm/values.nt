@@ -1,7 +1,7 @@
 <http://iflastandards.info/ns/isbdm/values/1022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1022> <http://purl.org/dc/terms/title> "ISBDM Category of Carrier value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1022> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has category of carrier element."@en .
-<http://iflastandards.info/ns/isbdm/values/1022> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1022> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1022> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1022> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1022> .
 <http://iflastandards.info/ns/isbdm/values/1022/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -297,7 +297,7 @@
 <http://iflastandards.info/ns/isbdm/values/1218> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1218> <http://purl.org/dc/terms/title> "ISBDM Media Type value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1218> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has media type element."@en .
-<http://iflastandards.info/ns/isbdm/values/1218> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1218> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1218> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1218> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1218> .
 <http://iflastandards.info/ns/isbdm/values/1218/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -357,7 +357,7 @@
 <http://iflastandards.info/ns/isbdm/values/1240> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1240> <http://purl.org/dc/terms/title> "ISBDM Bibliographic Format value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1240> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has bibliographic format element."@en .
-<http://iflastandards.info/ns/isbdm/values/1240> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1240> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1240> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1240> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1240> .
 <http://iflastandards.info/ns/isbdm/values/1240/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -453,7 +453,7 @@
 <http://iflastandards.info/ns/isbdm/values/1241> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1241> <http://purl.org/dc/terms/title> "ISBDM Binding value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1241> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has binding element."@en .
-<http://iflastandards.info/ns/isbdm/values/1241> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1241> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1241> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1241> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1241> .
 <http://iflastandards.info/ns/isbdm/values/1241/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -535,7 +535,7 @@
 <http://iflastandards.info/ns/isbdm/values/1256> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1256> <http://purl.org/dc/terms/title> "ISBDM Manufacturing Process value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1256> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has manufacturing process element."@en .
-<http://iflastandards.info/ns/isbdm/values/1256> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1256> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1256> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1256> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1256> .
 <http://iflastandards.info/ns/isbdm/values/1256/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -663,7 +663,7 @@
 <http://iflastandards.info/ns/isbdm/values/1262> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1262> <http://purl.org/dc/terms/title> "ISBDM Unitary Structure value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1262> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has unitary structure element."@en .
-<http://iflastandards.info/ns/isbdm/values/1262> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1262> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1262> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1262> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1262> .
 <http://iflastandards.info/ns/isbdm/values/1262/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -681,7 +681,7 @@
 <http://iflastandards.info/ns/isbdm/values/1264> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1264> <http://purl.org/dc/terms/title> "ISBDM Category of Content value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1264> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has category of embodied content element."@en .
-<http://iflastandards.info/ns/isbdm/values/1264> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1264> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1264> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1264> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1264> .
 <http://iflastandards.info/ns/isbdm/values/1264/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -850,7 +850,7 @@
 <http://iflastandards.info/ns/isbdm/values/1275> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1275> <http://purl.org/dc/terms/title> "ISBDM Extent of Unitary Structure value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1275> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has extent of unitary structure element."@en .
-<http://iflastandards.info/ns/isbdm/values/1275> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1275> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1275> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1275> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1275> .
 <http://iflastandards.info/ns/isbdm/values/1275/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -999,7 +999,7 @@
 <http://iflastandards.info/ns/isbdm/values/1278> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1278> <http://purl.org/dc/terms/title> "ISBDM Extent of Aggregated Content value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1278> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has extent of aggregated content element."@en .
-<http://iflastandards.info/ns/isbdm/values/1278> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1278> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1278> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1278> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1278> .
 <http://iflastandards.info/ns/isbdm/values/1278/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -1120,7 +1120,7 @@
 <http://iflastandards.info/ns/isbdm/values/1283> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1283> <http://purl.org/dc/terms/title> "ISBDM Regional Encoding value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1283> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has regional encoding element."@en .
-<http://iflastandards.info/ns/isbdm/values/1283> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1283> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1283> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1283> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1283> .
 <http://iflastandards.info/ns/isbdm/values/1283/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -1216,7 +1216,7 @@
 <http://iflastandards.info/ns/isbdm/values/1285> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1285> <http://purl.org/dc/terms/title> "ISBDM Designation of Sound Channels value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1285> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has designation of number of sound channels element."@en .
-<http://iflastandards.info/ns/isbdm/values/1285> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1285> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1285> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1285> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1285> .
 <http://iflastandards.info/ns/isbdm/values/1285/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -1246,7 +1246,7 @@
 <http://iflastandards.info/ns/isbdm/values/1288> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
 <http://iflastandards.info/ns/isbdm/values/1288> <http://purl.org/dc/terms/title> "ISBDM Layout of Embodied Content value vocabulary"@en .
 <http://iflastandards.info/ns/isbdm/values/1288> <http://purl.org/dc/terms/description> "This value vocabulary is a source of values for a has layout of embodied content element."@en .
-<http://iflastandards.info/ns/isbdm/values/1288> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/values/1288> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/values/1288> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en .
 <http://iflastandards.info/ns/isbdm/values/1288> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://iflastandards.info/ns/isbdm/elements/P1288> .
 <http://iflastandards.info/ns/isbdm/values/1288/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
