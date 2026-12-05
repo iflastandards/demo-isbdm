@@ -1,0 +1,70 @@
+# Settings for building ISBD for Manifestation. Editors don't need to change this file.
+name: ISBD for Manifestation
+short: ISBDM
+edition: Demonstration of the September 2025 version
+prefix: isbdm
+path: isbdm
+namespace: http://iflastandards.info/ns/isbdm/elements/
+# The demonstration's element URIs are not agreed yet (decision of 2 December 2026).
+uriNote: provisional
+# Shown at the top of every page.
+banner: This is a demonstration of a publishing workflow, not an official IFLA publication. The approved ISBD for Manifestation is at <a href="https://www.iflastandards.info/ISBDM/">iflastandards.info/ISBDM</a>.
+
+# Navigation groups, built from each page's category, in this order. Labels are the English
+# words; a translation gives them in its own language.
+groups:
+  by: category
+  labels:
+    introduction: Introduction
+    assessment: Assessment
+    statement: Statements
+    note: Notes
+    attribute: Attributes
+    relationship: Relationships
+    values: Values
+    glossary: Glossary
+    examples: Examples
+    about: About
+  # Full-size diagrams are reached from the diagrams themselves.
+  hidden: [images]
+  # In each group, these come first, in this order.
+  typeOrder: [section, general, group, transcription, transcription-examples]
+  # After the elements, these kinds of page follow in this order, each in order of title.
+  restOrder: [vocabulary, scheme, example]
+
+# Which headings put their paragraphs in a coloured box.
+boxes:
+  Additional information: guid
+  Element values: guid
+  String encoding schemes: guid
+  Stipulations: stip
+# The colour of a box under no heading, by the page's type or category.
+pageBoxes:
+  general: stip
+  transcription: stip
+  transcription-examples: guid
+  section: guid
+  group: guid
+  vocabulary: guid
+  scheme: guid
+  introduction: guid
+  assessment: guid
+  about: guid
+  values: guid
+  glossary: guid
+# A blockquote is the examples for the box above it, hidden until selected.
+examples: blockquote
+
+# The pages that explain the marks for mandatory and not repeatable.
+marks:
+  mandatory: i022
+  notRepeatable: i023
+
+# Each page links to its source and to a form for a comment on it.
+feedback:
+  repo: iflastandards/demo-isbdm
+  branch: main
+  source: docs/en
+  template: page-comment.yml
+  # A placeholder until the ISBD Review Group names its secretary.
+  email: secretary@example.org

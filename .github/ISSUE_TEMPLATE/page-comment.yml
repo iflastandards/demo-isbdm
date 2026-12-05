@@ -1,0 +1,37 @@
+# The form behind "Comment on this page" on every published page.
+# The page and its source are filled in from the link (tools/prepare.mjs, feedbackLinks).
+# Copy into .github/ISSUE_TEMPLATE/ of each public repository.
+name: Comment on a page
+description: A comment, question or correction about one page of the standard.
+title: "[page] "
+labels: ["comment"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for commenting. **Comments are public:** anyone can read what you write here, with your GitHub name.
+        Write about one page at a time. The editors answer here and, if the text changes, link the change.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Filled in when you come from the page's "Comment on this page" link.
+    validations:
+      required: true
+  - type: textarea
+    id: comment
+    attributes:
+      label: Your comment
+      description: What should change, or what is unclear? Quote the words you mean, if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested wording
+      description: Optional. The text as you would like it to read.
+  - type: input
+    id: source
+    attributes:
+      label: Source file
+      description: Filled in from the link. Leave it as it is.
