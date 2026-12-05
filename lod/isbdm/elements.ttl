@@ -1,0 +1,1468 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix reg: <http://metadataregistry.org/uri/profile/regap/> .
+@prefix isbdm: <http://iflastandards.info/ns/isbdm/elements/> .
+@prefix lrmer: <http://iflastandards.info/ns/lrm/lrmer/> .
+@prefix isbdmv: <http://iflastandards.info/ns/isbdm/values/> .
+
+<http://iflastandards.info/ns/isbdm/elements/>
+    a owl:Ontology ;
+    dct:title "ISBD for Manifestation: elements"@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Demonstration. Generated from the Markdown of ISBD for Manifestation (September 2025). The URIs are provisional until the ISBD Review Group agrees them."@en .
+
+isbdm:P1001
+    a rdf:Property ;
+    rdfs:label "has work associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a work."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E2 ;
+    rdfs:subPropertyOf isbdm:P1291 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1002
+    a rdf:Property ;
+    rdfs:label "has expression associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to an expression."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E3 ;
+    rdfs:subPropertyOf isbdm:P1291 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1003
+    a rdf:Property ;
+    rdfs:label "has manifestation associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1291 ;
+    owl:inverseOf isbdm:P1003 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1004
+    a rdf:Property ;
+    rdfs:label "has item associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to an item."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E5 ;
+    rdfs:subPropertyOf isbdm:P1291 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1005
+    a rdf:Property ;
+    rdfs:label "has agent associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to an agent."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E6 ;
+    rdfs:subPropertyOf isbdm:P1291 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1006
+    a rdf:Property ;
+    rdfs:label "has person associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a person."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E7 ;
+    rdfs:subPropertyOf isbdm:P1005 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1007
+    a rdf:Property ;
+    rdfs:label "has collective agent associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a collective agent."@en ;
+    skos:scopeNote "This element includes a corporate body, a family, and a government."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E8 ;
+    rdfs:subPropertyOf isbdm:P1005 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1008
+    a rdf:Property ;
+    rdfs:label "has nomen associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a nomen."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1291 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1009
+    a rdf:Property ;
+    rdfs:label "has place associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a place."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E10 ;
+    rdfs:subPropertyOf isbdm:P1291 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1010
+    a rdf:Property ;
+    rdfs:label "has time-span associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a time-span."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E11 ;
+    rdfs:subPropertyOf isbdm:P1291 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1011
+    a rdf:Property ;
+    rdfs:label "has item that exemplifies manifestation"@en ;
+    skos:definition "Relates a manifestation to an item that reflects the characteristics of the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E5 ;
+    rdfs:subPropertyOf isbdm:P1004 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1012
+    a rdf:Property ;
+    rdfs:label "has expression embodied in manifestation"@en ;
+    skos:definition "Relates a manifestation to an expression that is carried by the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E3 ;
+    rdfs:subPropertyOf isbdm:P1002 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1013
+    a rdf:Property ;
+    rdfs:label "has sub-unit"@en ;
+    skos:definition "Relates a manifestation to a manifestation that is a physical or logical part of the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1003 ;
+    owl:inverseOf isbdm:P1014 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1014
+    a rdf:Property ;
+    rdfs:label "has super-unit"@en ;
+    skos:definition "Relates a manifestation to a manifestation that is the physical or logical whole of the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1003 ;
+    owl:inverseOf isbdm:P1013 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1015
+    a rdf:Property ;
+    rdfs:label "has manifestation reproduced by manifestation"@en ;
+    skos:definition "Relates a manifestation to a manifestation that exists previously and whose content is carried by the new manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1003 ;
+    owl:inverseOf isbdm:P1016 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1016
+    a rdf:Property ;
+    rdfs:label "has manifestation that reproduces manifestation"@en ;
+    skos:definition "Relates a manifestation to a manifestation that is created subsequently and which carries the content of the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1003 ;
+    owl:inverseOf isbdm:P1015 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1017
+    a rdf:Property ;
+    rdfs:label "has item reproduced by manifestation"@en ;
+    skos:definition "Relates a manifestation to an item that exemplifies a previous manifestation and whose content is carried by the new manifestation."@en ;
+    skos:scopeNote "This element applies to an item that has been modified."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E5 ;
+    rdfs:subPropertyOf isbdm:P1004 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1018
+    a rdf:Property ;
+    rdfs:label "has alternate manifestation"@en ;
+    skos:definition "Relates a manifestation to a manifestation that carries the same content and is published or produced at the same time as a distinct manifestation with different characteristics."@en ;
+    skos:scopeNote "Different characteristics include the category of carrier and publisher agent."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1003 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1019
+    a rdf:Property ;
+    rdfs:label "has creator agent of manifestation"@en ;
+    skos:definition "Relates a manifestation to an agent who is responsible for its manufacture, production, or publication."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E6 ;
+    rdfs:subPropertyOf isbdm:P1005 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1020
+    a rdf:Property ;
+    rdfs:label "has manufacturer agent"@en ;
+    skos:definition "Relates a manifestation to an agent who is responsible for its creation by using a mechanical process."@en ;
+    skos:scopeNote "A mechanical process includes a printing or digital manufacturing process."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E6 ;
+    rdfs:subPropertyOf isbdm:P1019 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1021
+    a rdf:Property ;
+    rdfs:label "has distributor agent"@en ;
+    skos:definition "Relates a manifestation to an agent who is responsible for its distribution."@en ;
+    skos:scopeNote "This element includes distribution by bookselling."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E6 ;
+    rdfs:subPropertyOf isbdm:P1005 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1022
+    a rdf:Property ;
+    rdfs:label "has category of carrier"@en ;
+    skos:definition "Relates a manifestation to a grouping that is based on a combination of the type of intermediation device required to access the content, the housing format, and the storage medium format of the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1263 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1023
+    a rdf:Property ;
+    rdfs:label "has extent of manifestation"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is a quantification of the physical characteristics of the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1024
+    a rdf:Property ;
+    rdfs:label "has intended audience of manifestation"@en ;
+    skos:definition "Relates a manifestation to a category of users for whom a manifestation is issued."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1263 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1025
+    a rdf:Property ;
+    rdfs:label "has manifestation statement"@en ;
+    skos:definition "Relates a manifestation to a statement that appears in a manifestation to represent aspects of itself."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1027
+    a rdf:Property ;
+    rdfs:label "has use rights"@en ;
+    skos:definition "Relates a manifestation to restrictions on access and usage that apply to all exemplars of the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1028
+    a rdf:Property ;
+    rdfs:label "has manifestation statement of title and responsibility"@en ;
+    skos:definition "Relates a manifestation to a manifestation statement that includes titles of the manifestation and the names, functions, and other details of agents who are responsible for the creation of works and expressions that are embodied in the manifestation."@en ;
+    skos:scopeNote "This element includes titles proper and variant titles of the manifestation, and titles of works and expressions that are embodied in the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1025 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1029
+    a rdf:Property ;
+    rdfs:label "has manifestation statement of edition"@en ;
+    skos:definition "Relates a manifestation to a manifestation statement that indicates that the manifestation is a version of another manifestation, and the names, functions, and other details of agents who are responsible for the creation of works and expressions that are embodied in the version."@en ;
+    skos:scopeNote "This element includes editions and drafts, presentation and layout versions, and stages in the manufacture of another manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1025 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1030
+    a rdf:Property ;
+    rdfs:label "has manifestation statement of publication, production, manufacture, or distribution"@en ;
+    skos:definition "Relates a manifestation to a manifestation statement that includes dates and places of publication, production, manufacture, or distribution of the manifestation, and the names and functions of agents who are responsible for publication, production, manufacture, or distribution of the manifestation."@en ;
+    skos:scopeNote "This element includes roles of agents who are involved in any aspect of the creation and distribution of a manifestation. Creation roles include printing and other forms of mechanical reproduction. Distribution roles include bookselling and other forms of product retail. This element includes statements of copyright, license, or privilege."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1025 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1031
+    a rdf:Property ;
+    rdfs:label "has manifestation statement of issue or iteration"@en ;
+    skos:definition "Relates a manifestation to a manifestation statement that indicates that the manifestation embodies an issue, iteration, or unit of a diachronic work, and the names, functions, and other details of agents who are responsible for the creation of the diachronic work."@en ;
+    skos:scopeNote "This element includes a statement of the title, identifiers, and responsibility of the diachronic work and designations of the issue, iteration, or unit."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1025 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1032
+    a rdf:Property ;
+    rdfs:label "has manifestation statement of category"@en ;
+    skos:definition "Relates a manifestation to a manifestation statement that includes information that is relevant to specific categories to which the manifestation belongs."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1025 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1034
+    a rdf:Property ;
+    rdfs:label "has manifestation statement of identifier and terms of availability"@en ;
+    skos:definition "Relates a manifestation to a statement that includes identifiers of the manifestation and general information about obtaining items that exemplify the manifestation."@en ;
+    skos:scopeNote "This element includes identifiers such as key titles, standard numbers, catalogue numbers, plate numbers, and chronological and numeric designations. Terms of availability include limitations on the number of exemplars, the cost, or an indication that there is no cost, of purchasing or borrowing an exemplar, and the categories of agent to whom the terms apply."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1025 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1037
+    a rdf:Property ;
+    rdfs:label "has title of manifestation"@en ;
+    skos:definition "Relates a manifestation to a nomen that is an uncontrolled label."@en ;
+    skos:scopeNote "This element includes a title proper, a variant title, a collective title, a common title, a compound title, and a title of a sub-unit."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1274 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1038
+    a rdf:Property ;
+    rdfs:label "has title proper"@en ;
+    skos:definition "Relates a manifestation to a nomen that is a title of the manifestation that is selected for preference."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1037 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1111
+    a rdf:Property ;
+    rdfs:label "has identifier of manifestation"@en ;
+    skos:definition "Relates a manifestation to a nomen that is a designation that is assigned in an identifier system."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1274 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1114
+    a rdf:Property ;
+    rdfs:label "has date of manufacture"@en ;
+    skos:definition "Relates a manifestation to a time-span during which the manifestation is manufactured."@en ;
+    skos:scopeNote "This element includes manufacture by printing."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E11 ;
+    rdfs:subPropertyOf isbdm:P1235 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1116
+    a rdf:Property ;
+    rdfs:label "has chronological designation"@en ;
+    skos:definition "Relates a manifestation to a nomen that is an identifier that represents a date or other timespan to indicate a position in a sequence of issues or iterations of a diachronic work."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies the expression of a diachronic work or an expression of an issue or iteration of a diachronic work."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1111 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1117
+    a rdf:Property ;
+    rdfs:label "has numeric designation"@en ;
+    skos:definition "Relates a manifestation to a nomen that is an identifier that includes numbers or alphabetic characters to indicate a position in a sequence of units of a multiple unit manifestation or of iterations of a diachronic work."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies the expression of a diachronic work or an expression of an issue or iteration of a diachronic work."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1111 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1200
+    a rdf:Property ;
+    rdfs:label "has note on manifestation statement"@en ;
+    skos:definition "Relates a manifestation to a note on manifestation that provides information about a manifestation statement that is transcribed from the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1207 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1201
+    a rdf:Property ;
+    rdfs:label "has note on manifestation statement of edition"@en ;
+    skos:definition "Relates a manifestation to a note on manifestation statement that provides information about a statement of edition that is transcribed from the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1200 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1202
+    a rdf:Property ;
+    rdfs:label "has note on manifestation statement of identifier and terms of availability"@en ;
+    skos:definition "Relates a manifestation to a note on manifestation statement that provides information about a statement of identifier and terms of availability that is transcribed from the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1200 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1203
+    a rdf:Property ;
+    rdfs:label "has note on manifestation statement of publication, production, manufacture, or distribution"@en ;
+    skos:definition "Relates a manifestation to a note on manifestation statement that provides information about a statement of publication, production, manufacture, or distribution that is transcribed from the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1200 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1204
+    a rdf:Property ;
+    rdfs:label "has note on manifestation statement of issue or iteration"@en ;
+    skos:definition "Relates a manifestation to a note on manifestation statement that provides information about a statement of issue or iteration that is transcribed from the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1200 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1205
+    a rdf:Property ;
+    rdfs:label "has note on manifestation statement of category"@en ;
+    skos:definition "Relates a manifestation to a note on manifestation statement that provides information about a statement of specific category that is transcribed from the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1200 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1206
+    a rdf:Property ;
+    rdfs:label "has note on manifestation statement of title and responsibility"@en ;
+    skos:definition "Relates a manifestation to a note on manifestation statement that provides information about a statement of title and responsibility that is transcribed from the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1200 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1207
+    a rdf:Property ;
+    rdfs:label "has note on manifestation"@en ;
+    skos:definition "Relates a manifestation to information about the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1208
+    a rdf:Property ;
+    rdfs:label "has date of distribution"@en ;
+    skos:definition "Relates a manifestation to a time-span during which the manifestation is distributed."@en ;
+    skos:scopeNote "This element includes distribution by bookselling."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E11 ;
+    rdfs:subPropertyOf isbdm:P1010 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1209
+    a rdf:Property ;
+    rdfs:label "has date of production"@en ;
+    skos:definition "Relates a manifestation to a time-span during which the manifestation is produced."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E11 ;
+    rdfs:subPropertyOf isbdm:P1235 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1210
+    a rdf:Property ;
+    rdfs:label "has date of publication"@en ;
+    skos:definition "Relates a manifestation to a time-span during which the manifestation is published."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E11 ;
+    rdfs:subPropertyOf isbdm:P1235 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1211
+    a rdf:Property ;
+    rdfs:label "has place of distribution"@en ;
+    skos:definition "Relates a manifestation to a place in which the manifestation is distributed."@en ;
+    skos:scopeNote "This element includes distribution by bookselling."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E10 ;
+    rdfs:subPropertyOf isbdm:P1009 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1212
+    a rdf:Property ;
+    rdfs:label "has place of production"@en ;
+    skos:definition "Relates a manifestation to a place in which the manifestation is produced."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E10 ;
+    rdfs:subPropertyOf isbdm:P1236 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1213
+    a rdf:Property ;
+    rdfs:label "has place of publication"@en ;
+    skos:definition "Relates a manifestation to a place in which the manifestation is published."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E10 ;
+    rdfs:subPropertyOf isbdm:P1236 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1214
+    a rdf:Property ;
+    rdfs:label "has place of manufacture"@en ;
+    skos:definition "Relates a manifestation to a place in which the manifestation is manufactured."@en ;
+    skos:scopeNote "This element includes manufacture by printing."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E10 ;
+    rdfs:subPropertyOf isbdm:P1236 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1215
+    a rdf:Property ;
+    rdfs:label "has fingerprint"@en ;
+    skos:definition "Relates a manifestation to a nomen that is an identifier that is a sequence of characters that is derived from the text of the manifestation."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies text content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1111 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1216
+    a rdf:Property ;
+    rdfs:label "has producer agent"@en ;
+    skos:definition "Relates a manifestation to an agent who is responsible for its creation by using an artisanal or hand-made process."@en ;
+    skos:scopeNote "A hand-made process includes handwriting, drawing, or typing."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E6 ;
+    rdfs:subPropertyOf isbdm:P1019 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1217
+    a rdf:Property ;
+    rdfs:label "has publisher agent"@en ;
+    skos:definition "Relates a manifestation to an agent who is responsible for organizing its creation by a mechanical process that is used by a manufacturer."@en ;
+    skos:scopeNote "A mechanical process includes a printing or digital manufacturing process."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E6 ;
+    rdfs:subPropertyOf isbdm:P1019 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1218
+    a rdf:Property ;
+    rdfs:label "has media type"@en ;
+    skos:definition "Relates a manifestation to a grouping that is based on the type of intermediation device required to render, view, run, etc., the content of a manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1263 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1219
+    a rdf:Property ;
+    rdfs:label "has note on category of manifestation"@en ;
+    skos:definition "Relates a manifestation to a note on manifestation that provides information about specific categories to which the manifestation belongs."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1207 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1220
+    a rdf:Property ;
+    rdfs:label "has work embodied in manifestation"@en ;
+    skos:definition "Relates a manifestation to a work that is carried by the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E2 ;
+    rdfs:subPropertyOf isbdm:P1001 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1221
+    a rdf:Property ;
+    rdfs:label "has material"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is the kind of substance of which the manifestation is composed."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1222
+    a rdf:Property ;
+    rdfs:label "has base material"@en ;
+    skos:definition "Relates a manifestation to the kind of substance of which its underlying carrier is composed."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1221 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1223
+    a rdf:Property ;
+    rdfs:label "has applied material"@en ;
+    skos:definition "Relates a manifestation to the kind of substance which is applied to its underlying carrier."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1221 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1224
+    a rdf:Property ;
+    rdfs:label "has playing speed"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is the rate of movement of the carrier that is required to access dynamic content."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies cartographic moving image, performed music, sounds, spoken word, three-dimensional moving image, two-dimensional moving image, and performed music content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1225
+    a rdf:Property ;
+    rdfs:label "has recording method"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is the method that is used to record content that is embodied in the manifestation."@en ;
+    skos:scopeNote "This element applies to a manifestation that is an audio disc that uses an analogue encoding."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1228
+    a rdf:Property ;
+    rdfs:label "has number of recording tracks"@en ;
+    skos:definition "Relates a manifestation to an extent of unit that is the number of distinct parallel streams of a single expression of performed music, sounds, or spoken word content that can be embodied in the unit."@en ;
+    skos:scopeNote "This element applies to a manifestation that is an audio belt, audio cartridge, audio cylinder, audio disc, audio roll, audiocassette, or audio tape reel."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1276 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1229
+    a rdf:Property ;
+    rdfs:label "has track configuration"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is the configuration of its tracks."@en ;
+    skos:scopeNote "This element applies to a manifestation that is an audio tape reel or audiocassette."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1230
+    a rdf:Property ;
+    rdfs:label "has number of sound channels"@en ;
+    skos:definition "Relates a manifestation to an extent of embodied content that is the number of distinct parallel streams that embody a single expression of audio content."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies performed music, sounds, or spoken word content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1277 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1231
+    a rdf:Property ;
+    rdfs:label "has equalization"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is the method that is used to adjust the volume of different frequency bands in audio content that is embodied in the manifestation."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies performed music, sounds, or spoken word content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1232
+    a rdf:Property ;
+    rdfs:label "has noise reduction"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is the process that is used to remove noise from audio content that is embodied in the manifestation."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies performed music, sounds, or spoken word content in an analogue encoding."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1234
+    a rdf:Property ;
+    rdfs:label "has access point of manifestation"@en ;
+    skos:definition "Relates a manifestation to a nomen of the manifestation that is constructed using a string encoding scheme in an authority file."@en ;
+    skos:scopeNote "This element includes an authorized and variant access point."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1274 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1235
+    a rdf:Property ;
+    rdfs:label "has date of creation of manifestation"@en ;
+    skos:definition "Relates a manifestation to a time-span during which the manifestation is created."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E10 ;
+    rdfs:subPropertyOf isbdm:P1010 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1236
+    a rdf:Property ;
+    rdfs:label "has place of creation of manifestation"@en ;
+    skos:definition "Relates a manifestation to a place in which the manifestation is manufactured, produced, or published."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E10 ;
+    rdfs:subPropertyOf isbdm:P1009 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1237
+    a rdf:Property ;
+    rdfs:label "has dimensions"@en ;
+    skos:definition "Relates a manifestation to an extent of unit that is a set of measurements of the size of the unit"@en ;
+    skos:scopeNote "Dimensions include height, width, and depth."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1276 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1238
+    a rdf:Property ;
+    rdfs:label "has terms of availability"@en ;
+    skos:definition "Relates a manifestation to a statement of how an exemplar of the manifestation may be obtained."@en ;
+    skos:scopeNote "This element includes limitations on the number of exemplars, the cost, or an indication that there is no cost, of purchasing or borrowing an exemplar, and the categories of agent to whom the terms apply."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1027 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1239
+    a rdf:Property ;
+    rdfs:label "has frame alignment"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is the layout of frames that embody content in the manifestation."@en ;
+    skos:scopeNote "This element applies to a manifestation that is an aperture card, film cartridge, film cassette, film reel, film roll, film slip, filmstrip, filmstrip cartridge, microfilm cartridge, microfilm cassette, microfilm reel, microfilm roll, or microfilm slip."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1240
+    a rdf:Property ;
+    rdfs:label "has bibliographic format"@en ;
+    skos:definition "Relates a manifestation to an extent of unit that is the number of type-pages in each type-forme."@en ;
+    skos:scopeNote "This element applies to a manifestation that is an older printed sheet or volume."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1276 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1241
+    a rdf:Property ;
+    rdfs:label "has binding"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is the method of attaching more than one sheet to form a single unit."@en ;
+    skos:scopeNote "This element applies to a manifestation that is a volume."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1242
+    a rdf:Property ;
+    rdfs:label "has physical characteristic"@en ;
+    skos:definition "Relates a manifestation to a material or structural aspect of the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1243
+    a rdf:Property ;
+    rdfs:label "has reduction ratio"@en ;
+    skos:definition "Relates a manifestation to an extent of embodied content that is the magnification factor that is required to view the content."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies cartographic image, notated movement, notated music, still image, and text content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1277 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1244
+    a rdf:Property ;
+    rdfs:label "has date of copyright of manifestation"@en ;
+    skos:definition "Relates a manifestation to a time-span during which the manifestation or its content is legally registered."@en ;
+    skos:scopeNote "This element includes the assignment of a phonogram, a license for an unpublished manifestation, or a privilege to print."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E11 ;
+    rdfs:subPropertyOf isbdm:P1010 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1245
+    a rdf:Property ;
+    rdfs:label "has variant title of manifestation"@en ;
+    skos:definition "Relates a manifestation to a nomen that is a title of the manifestation that is not selected for preference."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1037 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1246
+    a rdf:Property ;
+    rdfs:label "has creator person of manifestation"@en ;
+    skos:definition "Relates a manifestation to a person who is responsible for its manufacture, production, or publication."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E7 ;
+    rdfs:subPropertyOf isbdm:P1019 ;
+    rdfs:subPropertyOf isbdm:P1006 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1247
+    a rdf:Property ;
+    rdfs:label "has manufacturer person"@en ;
+    skos:definition "Relates a manifestation to a person who is responsible for its creation by using a mechanical process."@en ;
+    skos:scopeNote "A mechanical process includes a printing or digital manufacturing process."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E7 ;
+    rdfs:subPropertyOf isbdm:P1246 ;
+    rdfs:subPropertyOf isbdm:P1020 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1248
+    a rdf:Property ;
+    rdfs:label "has producer person"@en ;
+    skos:definition "Relates a manifestation to a person who is responsible for its creation by using an artisanal or hand-made process."@en ;
+    skos:scopeNote "A hand-made process includes handwriting, drawing, or typing."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E7 ;
+    rdfs:subPropertyOf isbdm:P1246 ;
+    rdfs:subPropertyOf isbdm:P1216 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1249
+    a rdf:Property ;
+    rdfs:label "has publisher person"@en ;
+    skos:definition "Relates a manifestation to a person who is responsible for organizing its creation by a mechanical process that is used by a manufacturer."@en ;
+    skos:scopeNote "A mechanical process includes a printing or digital manufacturing process."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E7 ;
+    rdfs:subPropertyOf isbdm:P1246 ;
+    rdfs:subPropertyOf isbdm:P1217 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1250
+    a rdf:Property ;
+    rdfs:label "has distributor person"@en ;
+    skos:definition "Relates a manifestation to a person who is responsible for its distribution."@en ;
+    skos:scopeNote "This element includes distribution by bookselling."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E7 ;
+    rdfs:subPropertyOf isbdm:P1006 ;
+    rdfs:subPropertyOf isbdm:P1021 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1251
+    a rdf:Property ;
+    rdfs:label "has creator collective agent of manifestation"@en ;
+    skos:definition "Relates a manifestation to a collective agent who is responsible for its manufacture, production, or publication."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E8 ;
+    rdfs:subPropertyOf isbdm:P1007 ;
+    rdfs:subPropertyOf isbdm:P1019 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1252
+    a rdf:Property ;
+    rdfs:label "has manufacturer collective agent"@en ;
+    skos:definition "Relates a manifestation to a collective agent who is responsible for its creation by using a mechanical process."@en ;
+    skos:scopeNote "A mechanical process includes a printing or digital manufacturing process."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E8 ;
+    rdfs:subPropertyOf isbdm:P1251 ;
+    rdfs:subPropertyOf isbdm:P1020 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1253
+    a rdf:Property ;
+    rdfs:label "has producer collective agent"@en ;
+    skos:definition "Relates a manifestation to a collective agent who is responsible for its creation by using an artisanal or hand-made process."@en ;
+    skos:scopeNote "A hand-made process includes handwriting, drawing, or typing."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E8 ;
+    rdfs:subPropertyOf isbdm:P1251 ;
+    rdfs:subPropertyOf isbdm:P1216 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1254
+    a rdf:Property ;
+    rdfs:label "has publisher collective agent"@en ;
+    skos:definition "Relates a manifestation to a collective agent who is responsible for organizing its creation by a mechanical process that is used by a manufacturer."@en ;
+    skos:scopeNote "A mechanical process includes a printing or digital manufacturing process."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E8 ;
+    rdfs:subPropertyOf isbdm:P1251 ;
+    rdfs:subPropertyOf isbdm:P1217 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1255
+    a rdf:Property ;
+    rdfs:label "has distributor collective agent"@en ;
+    skos:definition "Relates a manifestation to a collective agent who is responsible for its distribution."@en ;
+    skos:scopeNote "This element includes distribution by bookselling."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E8 ;
+    rdfs:subPropertyOf isbdm:P1007 ;
+    rdfs:subPropertyOf isbdm:P1021 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1256
+    a rdf:Property ;
+    rdfs:label "has manufacturing process"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is a method that is used to create the items that exemplify the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1257
+    a rdf:Property ;
+    rdfs:label "has authorized access point of manifestation"@en ;
+    skos:definition "Relates a manifestation to a nomen that is an access point of the manifestation that is selected for preference in an authority file."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1234 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1258
+    a rdf:Property ;
+    rdfs:label "has variant access point of manifestation"@en ;
+    skos:definition "Relates a manifestation to a nomen that is an access point of the manifestation that is not selected for preference in an authority file."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1234 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1259
+    a rdf:Property ;
+    rdfs:label "has plate number"@en ;
+    skos:definition "Relates a manifestation to a nomen that is an identifier that is assigned by the publisher of the manifestation to the printing plates used in its manufacture."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies notated music content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1111 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1260
+    a rdf:Property ;
+    rdfs:label "has publisher number"@en ;
+    skos:definition "Relates a manifestation to a nomen that is a catalogue number that is assigned by the publisher of the manifestation to identify notated music in product catalogues and lists."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies notated music content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1261 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1261
+    a rdf:Property ;
+    rdfs:label "has catalogue number"@en ;
+    skos:definition "Relates a manifestation to a nomen that is an identifier that is assigned by the publisher of the manifestation for use in product catalogues and lists."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1111 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1262
+    a rdf:Property ;
+    rdfs:label "has unitary structure"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is its composition in one or more physical or logical parts."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1263
+    a rdf:Property ;
+    rdfs:label "has category of manifestation"@en ;
+    skos:definition "Relates a manifestation to a grouping that is based on the common characteristics of a kind of manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1264
+    a rdf:Property ;
+    rdfs:label "has category of embodied content"@en ;
+    skos:definition "Relates a manifestation to a grouping that is based on the type of content of an expression that is embodied in the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1263 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1265
+    a rdf:Property ;
+    rdfs:label "has note on entity associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a note on manifestation that provides information about an entity that is related to the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1207 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1266
+    a rdf:Property ;
+    rdfs:label "has note on agent associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a note on entity associated with manifestation that provides information about an agent who is related to the manifestation."@en ;
+    skos:scopeNote "An agent includes a person or a collective agent."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1265 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1267
+    a rdf:Property ;
+    rdfs:label "has note on expression associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a note on entity associated with manifestation that provides information about an expression that is related to the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1265 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1268
+    a rdf:Property ;
+    rdfs:label "has note on item associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a note on entity associated with manifestation that provides information about an item that is related to the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1265 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1269
+    a rdf:Property ;
+    rdfs:label "has note on manifestation associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a note on entity associated with manifestation that provides information about a manifestation that is related to the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1265 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1270
+    a rdf:Property ;
+    rdfs:label "has note on work associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a note on entity associated with manifestation that provides information about a work that is related to the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1265 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1271
+    a rdf:Property ;
+    rdfs:label "has note on place associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a note on entity associated with manifestation that provides information about a place that is related to the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1265 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1272
+    a rdf:Property ;
+    rdfs:label "has note on time-span associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a note on entity associated with manifestation that provides information about a time-span that is related to the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1265 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1273
+    a rdf:Property ;
+    rdfs:label "has note on nomen associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to a note on entity associated with manifestation that provides information about a nomen that is related to the manifestation."@en ;
+    skos:scopeNote "A nomen includes a title, access point, or identifier."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1265 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1274
+    a rdf:Property ;
+    rdfs:label "has appellation of manifestation"@en ;
+    skos:definition "Relates a manifestation to a nomen of the manifestation."@en ;
+    skos:scopeNote "This element includes a title, access point, or identifier of the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1008 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1275
+    a rdf:Property ;
+    rdfs:label "has extent of unitary structure"@en ;
+    skos:definition "Relates a manifestation to an extent of manifestation that is the number of sub-units of the same category of carrier of the manifestation."@en ;
+    skos:scopeNote "This element applies to a manifestation that has sub-units."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1023 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1276
+    a rdf:Property ;
+    rdfs:label "has extent of unit"@en ;
+    skos:definition "Relates a manifestation to an extent of manifestation that is a measurement of a component or characteristic of the manifestation or a sub-unit that is available to embody content."@en ;
+    skos:scopeNote "The measurement includes components or characteristics that do not embody content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1023 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1277
+    a rdf:Property ;
+    rdfs:label "has extent of embodied content"@en ;
+    skos:definition "Relates a manifestation to an extent of manifestation that is a measurement of the layout of content that is embodied in the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1023 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1278
+    a rdf:Property ;
+    rdfs:label "has extent of aggregated content"@en ;
+    skos:definition "Relates a manifestation to an extent of manifestation that is the number of expressions of the same kind that are embodied in the manifestation."@en ;
+    skos:scopeNote "This element applies to a manifestation that is an aggregate."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1023 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1279
+    a rdf:Property ;
+    rdfs:label "has holding"@en ;
+    skos:definition "Relates a manifestation to an item that is gathered into a collection."@en ;
+    skos:scopeNote "This element applies to a manifestation that is a collection manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E5 ;
+    rdfs:subPropertyOf isbdm:P1004 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1280
+    a rdf:Property ;
+    rdfs:label "has manifestation statement of extent"@en ;
+    skos:definition "Relates a manifestation to a manifestation statement that indicates a quantification of the physical characteristics of the manifestation."@en ;
+    skos:scopeNote "This element includes the extent of aggregated or embodied content and the extent of unit or unitary structure."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1025 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1281
+    a rdf:Property ;
+    rdfs:label "has image resolution"@en ;
+    skos:definition "Relates a manifestation to an extent of embodied content that is the density of the smallest logical pictorial unit that is used to compose image content."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies cartographic image, cartographic moving image, cartographic tactile image, cartographic tactile three-dimensional form, cartographic three-dimensional form, performed movement, still image, tactile image, tactile three-dimensional form, three-dimensional form, three-dimensional moving image, or two-dimensional moving image content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1277 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1282
+    a rdf:Property ;
+    rdfs:label "has note on manifestation statement of extent"@en ;
+    skos:definition "Relates a manifestation to a note on manifestation that provides information about a statement of extent that is transcribed from the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1200 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1283
+    a rdf:Property ;
+    rdfs:label "has regional encoding"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is a designation that indicates that content that is embodied in the manifestation is encoded to restrict access to one or more regions of the world."@en ;
+    skos:scopeNote "This element applies to a manifestation that is a videodisc."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1284
+    a rdf:Property ;
+    rdfs:label "has note on physical characteristic"@en ;
+    skos:definition "Relates a manifestation to a note on manifestation that provides information about a material or structural aspect of the manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range rdfs:Literal ;
+    rdfs:subPropertyOf isbdm:P1207 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1285
+    a rdf:Property ;
+    rdfs:label "has designation of number of sound channels"@en ;
+    skos:definition "Relates a manifestation to an extent of embodied content that is a standard configuration of distinct parallel streams that embody a single expression of audio content."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies performed music, sounds, or spoken word content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1277 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1286
+    a rdf:Property ;
+    rdfs:label "has uniform resource locator"@en ;
+    skos:definition "Relates a manifestation to a nomen that is an online address of the manifestation."@en ;
+    skos:scopeNote "This element applies to a manifestation that is an online resource."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1111 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1287
+    a rdf:Property ;
+    rdfs:label "has playing time"@en ;
+    skos:definition "Relates a manifestation to an extent of embodied content that is the duration of dynamic content."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies cartographic moving image, performed music, sounds, spoken word, three-dimensional moving image, two-dimensional moving image, or performed music content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1277 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1288
+    a rdf:Property ;
+    rdfs:label "has layout of embodied content"@en ;
+    skos:definition "Relates a manifestation to a physical characteristic that is a designation that indicates the arrangement of content that is embodied in the manifestation."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies cartographic image, cartographic tactile image, notated movement, notated music, still image, tactile image, tactile notated movement, tactile notated music, or text content."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1289
+    a rdf:Property ;
+    rdfs:label "has encoding format"@en ;
+    skos:definition "Relates a manifestation to a standard method for representing content that is embodied in a digital file."@en ;
+    skos:scopeNote "This element applies to a manifestation that embodies digital content in an audio disc, audiocassette, audiotape reel, computer card, computer chip cartridge, computer disc, computer disc cartridge, computer tape cartridge, computer tape cassette, computer tape reel, online resource, soundtrack reel, video cartridge, videocassette, videodisc, or videotape reel."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:subPropertyOf isbdm:P1242 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1290
+    a rdf:Property ;
+    rdfs:label "has location of collection"@en ;
+    skos:definition "Relates a manifestation to a place where the manifestation is stored."@en ;
+    skos:scopeNote "This element applies to a manifestation that is a collection manifestation."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E10 ;
+    rdfs:subPropertyOf isbdm:P1009 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1291
+    a rdf:Property ;
+    rdfs:label "has entity associated with manifestation"@en ;
+    skos:definition "Relates a manifestation to an entity."@en ;
+    skos:scopeNote "An entity includes an instance of any entity with an authoritative definition."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1292
+    a rdf:Property ;
+    rdfs:label "is subject manifestation of"@en ;
+    skos:definition "Relates a manifestation to a work that decribes it."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E2 ;
+    rdfs:subPropertyOf isbdm:P1001 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .
+
+isbdm:P1293
+    a rdf:Property ;
+    rdfs:label "is reference source of"@en ;
+    skos:definition "Relates a manifestation to a nomen for which the manifestation provides evidence of usage."@en ;
+    rdfs:domain lrmer:E4 ;
+    rdfs:range lrmer:E9 ;
+    rdfs:subPropertyOf isbdm:P1008 ;
+    rdfs:isDefinedBy <http://iflastandards.info/ns/isbdm/elements/> ;
+    reg:status <http://metadataregistry.org/uri/RegStatus/1001> ;
+    skos:editorialNote "Provisional URI."@en .

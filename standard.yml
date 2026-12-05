@@ -60,6 +60,16 @@ marks:
   mandatory: i022
   notRepeatable: i023
 
+# Listed on the home page; the build puts the files in the site's downloads folder.
+downloads:
+  - { label: PDF of the whole text, file: isbdm.pdf }
+  - { label: "Elements (Turtle)", file: elements.ttl }
+  - { label: "Elements (JSON-LD)", file: elements.jsonld }
+  - { label: "Elements (N-Triples)", file: elements.nt }
+  - { label: "Value vocabularies (Turtle)", file: values.ttl }
+  - { label: "Value vocabularies (JSON-LD)", file: values.jsonld }
+  - { label: "Value vocabularies (N-Triples)", file: values.nt }
+
 # Each page links to its source and to a form for a comment on it.
 feedback:
   repo: iflastandards/demo-isbdm
@@ -68,3 +78,30 @@ feedback:
   template: page-comment.yml
   # A placeholder until the ISBD Review Group names its secretary.
   email: secretary@example.org
+
+# Linked data, generated from the pages by tools/rdf.mjs. All ISBDM URIs are provisional
+# until the ISBD Review Group agrees them (decision of 2 December 2026).
+rdf:
+  version: 0.1.0
+  language: en
+  note: Demonstration. Generated from the Markdown of ISBD for Manifestation (September 2025). The URIs are provisional until the ISBD Review Group agrees them.
+  elementNote: Provisional URI.
+  conceptNote: Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own.
+  values: http://iflastandards.info/ns/isbdm/values/
+  prefixes:
+    lrmer: http://iflastandards.info/ns/lrm/lrmer/
+    isbdmv: http://iflastandards.info/ns/isbdm/values/
+  # Domains and ranges: the LRM entity of each name used in front matter.
+  classes:
+    Res: http://iflastandards.info/ns/lrm/lrmer/E1
+    Work: http://iflastandards.info/ns/lrm/lrmer/E2
+    Expression: http://iflastandards.info/ns/lrm/lrmer/E3
+    Manifestation: http://iflastandards.info/ns/lrm/lrmer/E4
+    Item: http://iflastandards.info/ns/lrm/lrmer/E5
+    Agent: http://iflastandards.info/ns/lrm/lrmer/E6
+    Person: http://iflastandards.info/ns/lrm/lrmer/E7
+    Collective Agent: http://iflastandards.info/ns/lrm/lrmer/E8
+    Nomen: http://iflastandards.info/ns/lrm/lrmer/E9
+    Place: http://iflastandards.info/ns/lrm/lrmer/E10
+    Time-span: http://iflastandards.info/ns/lrm/lrmer/E11
+    Literal: http://www.w3.org/2000/01/rdf-schema#Literal

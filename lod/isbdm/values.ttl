@@ -1,0 +1,1696 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix reg: <http://metadataregistry.org/uri/profile/regap/> .
+@prefix isbdm: <http://iflastandards.info/ns/isbdm/elements/> .
+@prefix lrmer: <http://iflastandards.info/ns/lrm/lrmer/> .
+@prefix isbdmv: <http://iflastandards.info/ns/isbdm/values/> .
+
+<http://iflastandards.info/ns/isbdm/values/1022>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Category of Carrier value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has category of carrier element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1022 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/2> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/3> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/4> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/5> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/6> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/7> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/8> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/9> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/10> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/11> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/12> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/13> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/14> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/15> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/16> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/17> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/18> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/19> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/20> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/21> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/22> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/23> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/24> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/25> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/26> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/27> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/28> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/29> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/30> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/31> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/32> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/33> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/34> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/35> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/36> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/37> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/38> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/39> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/40> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/41> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/42> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/43> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/44> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/45> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/46> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/47> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/48> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/1>
+    a skos:Concept ;
+    skos:prefLabel "aperture card"@en ;
+    skos:definition "A carrier type that consists of a card with one or more rectangular openings or apertures holding frames of microfilm."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/2>
+    a skos:Concept ;
+    skos:prefLabel "audio belt"@en ;
+    skos:definition "A carrier type that consists of a loop of flexible plastic or magnetic film on which audio signals are mechanically recorded, commonly known under the trade name Dictabelt."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/3>
+    a skos:Concept ;
+    skos:prefLabel "audio cartridge"@en ;
+    skos:definition "A carrier type that consists of a cartridge containing an audio tape."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/4>
+    a skos:Concept ;
+    skos:prefLabel "audio cylinder"@en ;
+    skos:definition "A carrier type that consists of a roller-shaped object on which sound waves are incised or indented in a continuous circular groove."@en ;
+    skos:scopeNote "Wax cylinders, wire cylinders, etc., are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/5>
+    a skos:Concept ;
+    skos:prefLabel "audio disc"@en ;
+    skos:definition "A carrier type that consists of a disc on which sound waves, recorded as modulations, pulses, etc., are incised or indented in a continuous spiral groove."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/6>
+    a skos:Concept ;
+    skos:prefLabel "audio roll"@en ;
+    skos:definition "A carrier type that consists of a roll of paper on which musical notes are represented by perforations, designed to mechanically reproduce the music when used in a player piano, player organ, etc."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/7>
+    a skos:Concept ;
+    skos:prefLabel "audio wire reel"@en ;
+    skos:definition "A carrier type that consists of a reel or spool of steel or stainless steel wire upon which audio signals are magnetically recorded."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/8>
+    a skos:Concept ;
+    skos:prefLabel "audiocassette"@en ;
+    skos:definition "A carrier type that consists of a cassette containing an audiotape."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/9>
+    a skos:Concept ;
+    skos:prefLabel "audiotape reel"@en ;
+    skos:definition "A carrier type that consists of an open reel holding a length of audiotape to be used with reel-to-reel audio equipment."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/10>
+    a skos:Concept ;
+    skos:prefLabel "card"@en ;
+    skos:definition "A carrier type that consists of a small sheet of opaque material."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/11>
+    a skos:Concept ;
+    skos:prefLabel "computer card"@en ;
+    skos:definition "A carrier type that consists of a card containing digitally encoded data designed for use with a computer."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/12>
+    a skos:Concept ;
+    skos:prefLabel "computer chip cartridge"@en ;
+    skos:definition "A carrier type that consists of a cartridge containing a miniaturized electronic circuit on a small wafer of semiconductor silicon, designed to provide additional processing, memory, or storage capacity."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/13>
+    a skos:Concept ;
+    skos:prefLabel "computer disc"@en ;
+    skos:definition "A carrier type that consists of a disc containing digitally encoded data that are magnetically or optically recorded."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/14>
+    a skos:Concept ;
+    skos:prefLabel "computer disc cartridge"@en ;
+    skos:definition "A carrier type that consists of a cartridge containing one or more computer discs."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/15>
+    a skos:Concept ;
+    skos:prefLabel "computer tape cartridge"@en ;
+    skos:definition "A carrier type that consists of a cartridge containing a computer tape."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/16>
+    a skos:Concept ;
+    skos:prefLabel "computer tape cassette"@en ;
+    skos:definition "A carrier type that consists of a cassette containing a computer tape."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/17>
+    a skos:Concept ;
+    skos:prefLabel "computer tape reel"@en ;
+    skos:definition "A carrier type that consists of an open reel holding a length of computer tape to be used with a computer tape drive."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/18>
+    a skos:Concept ;
+    skos:prefLabel "film cartridge"@en ;
+    skos:definition "A carrier type that consists of a cartridge containing a motion picture film."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/19>
+    a skos:Concept ;
+    skos:prefLabel "film cassette"@en ;
+    skos:definition "A carrier type that consists of a cassette containing a motion picture film."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/20>
+    a skos:Concept ;
+    skos:prefLabel "film reel"@en ;
+    skos:definition "A carrier type that consists of an open reel holding a motion picture film to be used with a motion picture film projector."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/21>
+    a skos:Concept ;
+    skos:prefLabel "film roll"@en ;
+    skos:definition "A carrier type that consists of a wound length of film."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/22>
+    a skos:Concept ;
+    skos:prefLabel "filmslip"@en ;
+    skos:definition "A carrier type that consists of a short strip of film, usually in rigid format rather than rolled."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/23>
+    a skos:Concept ;
+    skos:prefLabel "filmstrip"@en ;
+    skos:definition "A carrier type that consists of a roll of film, with or without recorded sound, containing a succession of images intended for projection one at a time."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/24>
+    a skos:Concept ;
+    skos:prefLabel "filmstrip cartridge"@en ;
+    skos:definition "A carrier type that consists of a cartridge containing a filmstrip."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/25>
+    a skos:Concept ;
+    skos:prefLabel "flipchart"@en ;
+    skos:definition "A carrier type that consists of a hinging device holding two or more sheets designed for use on an easel."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/26>
+    a skos:Concept ;
+    skos:prefLabel "microfiche"@en ;
+    skos:definition "A carrier type that consists of a sheet of film bearing a number of micro-images in a two-dimensional array."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/27>
+    a skos:Concept ;
+    skos:prefLabel "microfiche cassette"@en ;
+    skos:definition "A carrier type that consists of a cassette containing uncut microfiches."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/28>
+    a skos:Concept ;
+    skos:prefLabel "microfilm cartridge"@en ;
+    skos:definition "A carrier type that consists of a cartridge containing a microfilm."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/29>
+    a skos:Concept ;
+    skos:prefLabel "microfilm cassette"@en ;
+    skos:definition "A carrier type that consists of a cassette containing a microfilm."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/30>
+    a skos:Concept ;
+    skos:prefLabel "microfilm reel"@en ;
+    skos:definition "A carrier type that consists of an open reel holding a microfilm, to be threaded into a microfilm reader."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/31>
+    a skos:Concept ;
+    skos:prefLabel "microfilm roll"@en ;
+    skos:definition "A carrier type that consists of a wound length of microfilm."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/32>
+    a skos:Concept ;
+    skos:prefLabel "microfilm slip"@en ;
+    skos:definition "A carrier type that consists of a short strip of microfilm cut from a roll."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/33>
+    a skos:Concept ;
+    skos:prefLabel "microopaque"@en ;
+    skos:definition "A carrier type that consists of a card or sheet of opaque material bearing a number of micro-images in a two-dimensional array."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/34>
+    a skos:Concept ;
+    skos:prefLabel "microscope slide"@en ;
+    skos:definition "A carrier type that consists of a small sheet of transparent material, with or without a protective mount, bearing a minute object designed for use with a device such as a microscope."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/35>
+    a skos:Concept ;
+    skos:prefLabel "object"@en ;
+    skos:definition "A carrier type that consists of a three-dimensional artefact, a replica of an artefact, or a naturally-occurring object."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/36>
+    a skos:Concept ;
+    skos:prefLabel "online resource"@en ;
+    skos:definition "A carrier type that consists of a digital resource accessed by means of hardware and software connections to a communications network."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/37>
+    a skos:Concept ;
+    skos:prefLabel "overhead transparency"@en ;
+    skos:definition "A carrier type that consists of a sheet of transparent material, with or without a protective mount, bearing an image designed for use with an overhead projector."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/38>
+    a skos:Concept ;
+    skos:prefLabel "roll"@en ;
+    skos:definition "A carrier type that consists of a wound length of paper, film, tape, etc."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/39>
+    a skos:Concept ;
+    skos:prefLabel "sheet"@en ;
+    skos:definition "A carrier type that consists of a flat, thin piece of paper, plastic, etc."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/40>
+    a skos:Concept ;
+    skos:prefLabel "slide"@en ;
+    skos:definition "A carrier type that consists of a small sheet of transparent material, usually in a protective mount, bearing an image designed for use with a slide projector or viewer."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/41>
+    a skos:Concept ;
+    skos:prefLabel "sound-track reel"@en ;
+    skos:definition "A carrier type that consists of an open reel holding a length of film on which sound is recorded."@en ;
+    skos:scopeNote "Use for sound-track films, whether or not they are intended to accompany visual images on film."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/42>
+    a skos:Concept ;
+    skos:prefLabel "stereograph card"@en ;
+    skos:definition "A carrier type that consists of a card bearing stereographic images."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/43>
+    a skos:Concept ;
+    skos:prefLabel "stereograph disc"@en ;
+    skos:definition "A carrier type that consists of a disc with openings around the perimeter holding pairs of still images designed for use with a stereograph viewer."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/44>
+    a skos:Concept ;
+    skos:prefLabel "video cartridge"@en ;
+    skos:definition "A carrier type that consists of a cartridge containing a video tape."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/45>
+    a skos:Concept ;
+    skos:prefLabel "videocassette"@en ;
+    skos:definition "A carrier type that consists of a cassette containing a video tape."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/46>
+    a skos:Concept ;
+    skos:prefLabel "videodisc"@en ;
+    skos:definition "A carrier type that consists of a disc on which video signals, with or without sound, are recorded."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/47>
+    a skos:Concept ;
+    skos:prefLabel "videotape reel"@en ;
+    skos:definition "A carrier type that consists of an open reel holding a video tape for use with reel-to-reel video equipment."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1022/48>
+    a skos:Concept ;
+    skos:prefLabel "volume"@en ;
+    skos:definition "A carrier type that consists of one or more sheets bound or fastened together to form a single unit."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1022> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1022> .
+
+<http://iflastandards.info/ns/isbdm/values/1218>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Media Type value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has media type element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1218 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1218/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1218/2> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1218/3> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1218/4> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1218/5> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1218/6> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1218/7> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1218/8> .
+
+<http://iflastandards.info/ns/isbdm/values/1218/1>
+    a skos:Concept ;
+    skos:prefLabel "audio"@en ;
+    skos:definition "A media type used to store recorded sound, designed for use with a playback device such as a turntable, audiocassette player, CD player, or MP3 player."@en ;
+    skos:scopeNote "Media used to store digitally encoded as well as analog sound are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1218> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1218> .
+
+<http://iflastandards.info/ns/isbdm/values/1218/2>
+    a skos:Concept ;
+    skos:prefLabel "computer"@en ;
+    skos:definition "A media type used to store electronic files, designed for use with a computer."@en ;
+    skos:scopeNote "Media that are accessed remotely through file servers as well as direct-access media such as computer tapes and discs are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1218> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1218> .
+
+<http://iflastandards.info/ns/isbdm/values/1218/3>
+    a skos:Concept ;
+    skos:prefLabel "microform"@en ;
+    skos:definition "A media type used to store reduced-size images not readable to the human eye, designed for use with a device such as a microfilm or microfiche reader."@en ;
+    skos:scopeNote "Both transparent and opaque micrographic media are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1218> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1218> .
+
+<http://iflastandards.info/ns/isbdm/values/1218/4>
+    a skos:Concept ;
+    skos:prefLabel "microscopic"@en ;
+    skos:definition "A media type used to store minute objects, designed for use with a device such as a microscope to reveal details invisible to the naked eye."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1218> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1218> .
+
+<http://iflastandards.info/ns/isbdm/values/1218/5>
+    a skos:Concept ;
+    skos:prefLabel "projected"@en ;
+    skos:definition "A media type used to store moving or still images, designed for use with a projection device such as a motion picture film projector, slide projector, or overhead projector."@en ;
+    skos:scopeNote "Media designed to project both two-dimensional and three-dimensional images are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1218> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1218> .
+
+<http://iflastandards.info/ns/isbdm/values/1218/6>
+    a skos:Concept ;
+    skos:prefLabel "stereographic"@en ;
+    skos:definition "A media type used to store pairs of still images, designed for use with a device such as a stereoscope or stereograph viewer to give the effect of three dimensions."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1218> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1218> .
+
+<http://iflastandards.info/ns/isbdm/values/1218/7>
+    a skos:Concept ;
+    skos:prefLabel "unmediated"@en ;
+    skos:definition "A media type used to store content designed to be perceived directly through one or more of the human senses without the aid of an intermediating device."@en ;
+    skos:scopeNote "Media containing visual or tactile content produced using processes such as printing, engraving, lithography, etc., embossing, texturing, etc., or by means of handwriting, drawing, painting, etc., are included. Media used to convey three-dimensional forms such as sculptures, models, etc., are also included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1218> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1218> .
+
+<http://iflastandards.info/ns/isbdm/values/1218/8>
+    a skos:Concept ;
+    skos:prefLabel "video"@en ;
+    skos:definition "A media type used to store moving or still images, designed for use with a playback device such as a videocassette player or DVD player."@en ;
+    skos:scopeNote "Media used to store digitally encoded as well as analog images are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1218> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1218> .
+
+<http://iflastandards.info/ns/isbdm/values/1240>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Bibliographic Format value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has bibliographic format element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1240 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/2> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/3> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/4> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/5> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/6> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/7> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/8> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/9> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/10> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/11> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/12> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/13> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/14> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/15> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/1>
+    a skos:Concept ;
+    skos:prefLabel "4to"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/4 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/2>
+    a skos:Concept ;
+    skos:prefLabel "8vo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/8 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/3>
+    a skos:Concept ;
+    skos:prefLabel "12mo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/12 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/4>
+    a skos:Concept ;
+    skos:prefLabel "16mo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/16 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/5>
+    a skos:Concept ;
+    skos:prefLabel "18mo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/18 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/6>
+    a skos:Concept ;
+    skos:prefLabel "24mo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/24 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/7>
+    a skos:Concept ;
+    skos:prefLabel "32mo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/32 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/8>
+    a skos:Concept ;
+    skos:prefLabel "48mo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/48 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/9>
+    a skos:Concept ;
+    skos:prefLabel "64mo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/64 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/10>
+    a skos:Concept ;
+    skos:prefLabel "36mo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/36 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/11>
+    a skos:Concept ;
+    skos:prefLabel "72mo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/72 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/12>
+    a skos:Concept ;
+    skos:prefLabel "96mo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/96 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/13>
+    a skos:Concept ;
+    skos:prefLabel "128mo"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/128 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/14>
+    a skos:Concept ;
+    skos:prefLabel "folio"@en ;
+    skos:definition "A bibliographic format that consists of one or more leaves that are 1/2 of the whole sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1240/15>
+    a skos:Concept ;
+    skos:prefLabel "full-sheet"@en ;
+    skos:definition "A bibliographic format that consists of one or more sheets that have not been cut or folded."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1240> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1240> .
+
+<http://iflastandards.info/ns/isbdm/values/1241>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Binding value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has binding element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1241 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/2> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/3> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/4> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/5> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/6> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/7> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/8> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/9> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/10> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/11> .
+
+<http://iflastandards.info/ns/isbdm/values/1241/1>
+    a skos:Concept ;
+    skos:prefLabel "board book binding"@en ;
+    skos:definition "A type of binding for sheets of thick paperboard with covers that are folded and bound to form a spine."@en ;
+    skos:scopeNote "The binding is durable and often used for manifestations for children. Outer covers are of the same thickness of paperboard as the sheets."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1241> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1241> .
+
+<http://iflastandards.info/ns/isbdm/values/1241/2>
+    a skos:Concept ;
+    skos:prefLabel "case binding"@en ;
+    skos:definition "A type of binding that sews or glues sheets into sections that are glued together to form a flat spine and that are attached to endpapers which are in turn attached to a stiff outer casing."@en ;
+    skos:scopeNote "Sheets may be folded to form gatherings. The outer casing of the volume is usually made of board, wood, plastic, or some other rigid material."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1241> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1241> .
+
+<http://iflastandards.info/ns/isbdm/values/1241/3>
+    a skos:Concept ;
+    skos:prefLabel "closed ring binding"@en ;
+    skos:definition "A type of binding that uses two or more rings of metal or plastic that are threaded through holes along the edge of each sheet."@en ;
+    skos:scopeNote "The rings are widely spaced and require a spine to maintain the spacing. Outer covers may be attached directly to the spine, or threaded by the rings."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1241> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1241> .
+
+<http://iflastandards.info/ns/isbdm/values/1241/4>
+    a skos:Concept ;
+    skos:prefLabel "comb binding"@en ;
+    skos:definition "A type of binding that uses multiple closely-spaced curved flaps of metal or plastic that are threaded through holes along the edge of each sheet."@en ;
+    skos:scopeNote "The binding flaps usually form a curved spine. Outer covers are generally threaded by the flaps."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1241> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1241> .
+
+<http://iflastandards.info/ns/isbdm/values/1241/5>
+    a skos:Concept ;
+    skos:prefLabel "dos-a-dos binding"@en ;
+    skos:definition "A type of binding that uses two outer casings and an inner casing that is shared between two sets of sheets to form two spines."@en ;
+    skos:scopeNote "One spine faces outwards and the other spine faces inwards, depending on how the volume is oriented."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1241> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1241> .
+
+<http://iflastandards.info/ns/isbdm/values/1241/6>
+    a skos:Concept ;
+    skos:prefLabel "open ring binding"@en ;
+    skos:definition "A type of binding that uses two or more rings of metal or plastic that are threaded through holes along the edge of each sheet, and that can be opened to allow the removal or insertion of any sheet."@en ;
+    skos:scopeNote "The rings are widely spaced and require a spine to maintain the spacing. Outer covers may be attached directly to the spine or threaded by the rings."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1241> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1241> .
+
+<http://iflastandards.info/ns/isbdm/values/1241/7>
+    a skos:Concept ;
+    skos:prefLabel "perfect binding"@en ;
+    skos:definition "A type of binding that glues sheets together and to a flexible outer casing to form a spine."@en ;
+    skos:scopeNote "Sheets may be folded to form gatherings. The outer casing of the volume is usually made of thin card, plastic, or some other flexible material."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1241> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1241> .
+
+<http://iflastandards.info/ns/isbdm/values/1241/8>
+    a skos:Concept ;
+    skos:prefLabel "saddle stitch binding"@en ;
+    skos:definition "A type of binding that folds sheets and staples them along the fold to form a spine."@en ;
+    skos:scopeNote "The staples may be made of metal, plastic, or textile. Outer covers made of a flexible material are also folded and stapled to the sheets."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1241> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1241> .
+
+<http://iflastandards.info/ns/isbdm/values/1241/9>
+    a skos:Concept ;
+    skos:prefLabel "slide binding"@en ;
+    skos:definition "A type of binding that uses a single length of metal or plastic bent into a C cross-section which slides over the edge of each sheet to hold it in place."@en ;
+    skos:scopeNote "Outer covers of the volume may be made of a thin flexible material that can be inserted as a sheet into the binding strip."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1241> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1241> .
+
+<http://iflastandards.info/ns/isbdm/values/1241/10>
+    a skos:Concept ;
+    skos:prefLabel "spiral binding"@en ;
+    skos:definition "A type of binding that uses a continuous wire or plastic coil that is threaded through holes along the edge of each sheet."@en ;
+    skos:scopeNote "Outer covers of the volume may be made of a rigid or flexible material, and may be attached directly to the coil or threaded by the coil"@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1241> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1241> .
+
+<http://iflastandards.info/ns/isbdm/values/1241/11>
+    a skos:Concept ;
+    skos:prefLabel "springback binding"@en ;
+    skos:definition "A type of binding that clamps the edge of each sheet in a metal spring that is directly attached to a spine and outer covers, and that can be opened to allow the removal or insertion of any sheet."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1241> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1241> .
+
+<http://iflastandards.info/ns/isbdm/values/1256>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Manufacturing Process value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has manufacturing process element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1256 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/2> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/3> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/4> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/5> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/6> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/7> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/8> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/9> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/10> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/11> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/12> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/13> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/14> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/15> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/16> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/17> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/18> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/19> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/20> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/1>
+    a skos:Concept ;
+    skos:prefLabel "blueline process"@en ;
+    skos:definition "A production method that consists of a contact printing process based on diazonium salt and azo dye chemical reactions that renders all opaque tones or colours as blue on a neutral background."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/2>
+    a skos:Concept ;
+    skos:prefLabel "blueprint process"@en ;
+    skos:definition "A production method that consists of a contact printing process based on iron salt chemical reactions that renders all opaque tones or colours as white on a blue background."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/3>
+    a skos:Concept ;
+    skos:prefLabel "burning"@en ;
+    skos:definition "A production method that consists of the application of heat to mark the surface of a material."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/4>
+    a skos:Concept ;
+    skos:prefLabel "collotype"@en ;
+    skos:definition "A production method that consists of a contact printing process using a dichromate chemical reaction that hardens gelatin on exposure to ultraviolet light to produce a positive master that is subsequently used in a lithographic process."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/5>
+    a skos:Concept ;
+    skos:prefLabel "daguerreotype process"@en ;
+    skos:definition "A production method that consists of a photographic process using a silver-coated copper plate that is exposed in a camera and subsequently developed, usually using mercury vapour, and fixed with salt to create a positive image."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/6>
+    a skos:Concept ;
+    skos:prefLabel "embossing"@en ;
+    skos:definition "A production method that consists of the use of either a metal or plastic sheet as a master with specialized equipment to produce copies for a manifestation of a tactile expression."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/7>
+    a skos:Concept ;
+    skos:prefLabel "engraving"@en ;
+    skos:definition "A production method that consists of the incision of marks on the surface of a hard material using a sharp tool."@en ;
+    skos:scopeNote "Engraving includes the preparation of a printing plate for an intaglio process."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/8>
+    a skos:Concept ;
+    skos:prefLabel "etching"@en ;
+    skos:definition "A production method that consists of an intaglio process in which a design is worked into an acid-resistant substance coating a metal printing plate; the plate is then exposed to acid, which etches the plate where the metal is exposed, to create lines and dark areas."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/9>
+    a skos:Concept ;
+    skos:prefLabel "inscribing"@en ;
+    skos:definition "A production method that consists of a process that fixes signs and symbols onto a base material by cutting into the surface."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/10>
+    a skos:Concept ;
+    skos:prefLabel "lithography"@en ;
+    skos:definition "A production method that consists of a planographic printing process in which a stone or plate is prepared using a water-repelling substance making parts of the plate receptive to ink."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/11>
+    a skos:Concept ;
+    skos:prefLabel "photocopying"@en ;
+    skos:definition "A production method that consists of a macroform photoreproduction process using radiant energy in contact with or projected on opaque material."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/12>
+    a skos:Concept ;
+    skos:prefLabel "photoengraving"@en ;
+    skos:definition "A production method that consists of a photomechanical process for the preparation of chemically etched printing plates."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/13>
+    a skos:Concept ;
+    skos:prefLabel "photogravure process"@en ;
+    skos:definition "A production method that consists of an intaglio process in which the metal printing plate is prepared using a dichromate process to leave a gelatin resist coating of varying thickness that is etched to form cells of varying depth able to hold different amounts of ink."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/14>
+    a skos:Concept ;
+    skos:prefLabel "printing"@en ;
+    skos:definition "A production method that consists of a process that transfers a pictorial or textual image from a master carrier to the surface of another carrier, often using a plate, block, stone, or screen coated with a transferable material."@en ;
+    skos:scopeNote "Includes the production of photographic prints and paper copies of stored computer data."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/15>
+    a skos:Concept ;
+    skos:prefLabel "solid dot"@en ;
+    skos:definition "A production method for a manifestation of a tactile expression in which solid plastic dots are heat sealed onto the surface of thin but strong paper."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/16>
+    a skos:Concept ;
+    skos:prefLabel "stamping"@en ;
+    skos:definition "A production method that consists of the application of pressure to make an impression on the surface of a material."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/17>
+    a skos:Concept ;
+    skos:prefLabel "swell paper"@en ;
+    skos:definition "A production method for a manifestation of a tactile expression in which an image is printed on a special type of paper with embedded microcapsules of alcohol which burst when exposed to heat to make the surface of the paper swell up."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/18>
+    a skos:Concept ;
+    skos:prefLabel "thermoform"@en ;
+    skos:definition "A production method for a manifestation of a tactile expression in which a collage master is covered with a sheet of plastic, which is heated and vacuumed to generate a copy of a model or diagram."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/19>
+    a skos:Concept ;
+    skos:prefLabel "white print process"@en ;
+    skos:definition "A production method that consists of a contact printing process based on a light sensitive process that renders all opaque tones or colours as black or a colour on a white background."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1256/20>
+    a skos:Concept ;
+    skos:prefLabel "woodcut making"@en ;
+    skos:definition "A production method that consists of a relief process in which a design is cut into and printed from the surface of a wood block."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1256> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1256> .
+
+<http://iflastandards.info/ns/isbdm/values/1262>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Unitary Structure value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has unitary structure element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1262 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1262/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1262/2> .
+
+<http://iflastandards.info/ns/isbdm/values/1262/1>
+    a skos:Concept ;
+    skos:prefLabel "multiple unit"@en ;
+    skos:definition "A unitary structure that is two or more parts."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1262> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1262> .
+
+<http://iflastandards.info/ns/isbdm/values/1262/2>
+    a skos:Concept ;
+    skos:prefLabel "single unit"@en ;
+    skos:definition "A unitary structure that is a whole."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1262> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1262> .
+
+<http://iflastandards.info/ns/isbdm/values/1264>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Category of Content value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has category of embodied content element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1264 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/2> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/3> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/4> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/5> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/6> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/7> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/8> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/9> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/10> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/11> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/12> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/13> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/14> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/15> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/16> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/17> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/18> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/19> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/20> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/21> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/22> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/23> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/24> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/1>
+    a skos:Concept ;
+    skos:prefLabel "cartographic dataset"@en ;
+    skos:definition "A content type that consists of cartographic content expressed through a digitally encoded dataset intended to be processed by a computer."@en ;
+    skos:scopeNote "A cartographic dataset excludes cartographic data intended to be perceived in the form of an image or three-dimensional form."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/2>
+    a skos:Concept ;
+    skos:prefLabel "cartographic image"@en ;
+    skos:definition "A content type that consists of cartographic content expressed through line, shape, shading, etc., intended to be perceived visually as a still image or images in two dimensions."@en ;
+    skos:scopeNote "Maps, views, atlases, remote-sensing images, etc., are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/3>
+    a skos:Concept ;
+    skos:prefLabel "cartographic moving image"@en ;
+    skos:definition "A content type that consists of cartographic content expressed through images intended to be perceived as moving, in two dimensions."@en ;
+    skos:scopeNote "Satellite images of the earth or other celestial bodies in motion are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/4>
+    a skos:Concept ;
+    skos:prefLabel "cartographic tactile image"@en ;
+    skos:definition "A content type that consists of cartographic content expressed through line, shape, and/or other forms, intended to be perceived through touch as a still image in two dimensions."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/5>
+    a skos:Concept ;
+    skos:prefLabel "cartographic tactile three-dimensional form"@en ;
+    skos:definition "A content type that consists of cartographic content expressed through a form or forms intended to be perceived through touch as a three-dimensional form or forms."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/6>
+    a skos:Concept ;
+    skos:prefLabel "cartographic three-dimensional form"@en ;
+    skos:definition "A content type that consists of cartographic content expressed through a form or forms intended to be perceived visually in three-dimensions."@en ;
+    skos:scopeNote "Globes, relief models, etc., are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/7>
+    a skos:Concept ;
+    skos:prefLabel "computer dataset"@en ;
+    skos:definition "A content type that consists of content expressed through a digitally encoded dataset intended to be processed by a computer."@en ;
+    skos:scopeNote "Numeric data, environmental data, etc., used by applications software to calculate averages, correlations, etc., or to produce models, etc., but not normally displayed in its raw form, are included. Excludes data intended to be perceived visually in the form of notation, image, or three-dimensional form. For data intended to be perceived in an audible form, see performed music, sounds, and spoken word. For cartographic data, see cartographic dataset."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/8>
+    a skos:Concept ;
+    skos:prefLabel "computer program"@en ;
+    skos:definition "A content type that consists of content expressed through digitally encoded instructions intended to be processed and performed by a computer."@en ;
+    skos:scopeNote "Operating systems, applications software, etc., are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/9>
+    a skos:Concept ;
+    skos:prefLabel "notated movement"@en ;
+    skos:definition "A content type that consists of content expressed through a form of notation for movement intended to be perceived visually."@en ;
+    skos:scopeNote "All forms of movement notation other than those intended to be perceived through touch are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/10>
+    a skos:Concept ;
+    skos:prefLabel "notated music"@en ;
+    skos:definition "A content type that consists of content expressed through a form of musical notation intended to be perceived visually."@en ;
+    skos:scopeNote "All forms of music notation other than those intended to be perceived through touch are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/11>
+    a skos:Concept ;
+    skos:prefLabel "performed movement"@en ;
+    skos:definition "A content type that consists of content expressed through choreography in a visual form."@en ;
+    skos:scopeNote "Includes performed dance and mime, and animated choreography."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/12>
+    a skos:Concept ;
+    skos:prefLabel "performed music"@en ;
+    skos:definition "A content type that consists of content expressed through music in an audible form."@en ;
+    skos:scopeNote "Recorded performances of music, computer-generated music, etc., are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/13>
+    a skos:Concept ;
+    skos:prefLabel "sounds"@en ;
+    skos:definition "A content type that consists of content other than language or music, expressed in an audible form."@en ;
+    skos:scopeNote "Natural sounds, artificially produced sounds, etc., are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/14>
+    a skos:Concept ;
+    skos:prefLabel "spoken word"@en ;
+    skos:definition "A content type that consists of content expressed through language in an audible form."@en ;
+    skos:scopeNote "Recorded readings, recitations, speeches, interviews, oral histories, etc., computer-generated speech, etc., are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/15>
+    a skos:Concept ;
+    skos:prefLabel "still image"@en ;
+    skos:definition "A content type that consists of content expressed through line, shape, shading, etc., intended to be perceived visually as a still image or images in two dimensions."@en ;
+    skos:scopeNote "Drawings, paintings, diagrams, photographic images known as stills, etc., are included. For cartographic content intended to be perceived as a two-dimensional image, see cartographic image. For images intended to be perceived through touch, see tactile image."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/16>
+    a skos:Concept ;
+    skos:prefLabel "tactile image"@en ;
+    skos:definition "A content type that consists of content expressed through line, shape, and/or other forms, intended to be perceived through touch as a still image in two dimensions."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/17>
+    a skos:Concept ;
+    skos:prefLabel "tactile notated music"@en ;
+    skos:definition "A content type that consists of content expressed through a form of musical notation intended to be perceived through touch."@en ;
+    skos:scopeNote "Braille music and other tactile forms of musical notation are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/18>
+    a skos:Concept ;
+    skos:prefLabel "tactile notated movement"@en ;
+    skos:definition "A content type that consists of content expressed through a form of notation for movement intended to be perceived through touch."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/19>
+    a skos:Concept ;
+    skos:prefLabel "tactile text"@en ;
+    skos:definition "A content type that consists of content expressed through a form of notation for language intended to be perceived through touch."@en ;
+    skos:scopeNote "Braille text and other tactile forms of language notation are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/20>
+    a skos:Concept ;
+    skos:prefLabel "tactile three-dimensional form"@en ;
+    skos:definition "A content type that consists of content expressed through a form or forms intended to be perceived through touch as a three-dimensional form or forms."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/21>
+    a skos:Concept ;
+    skos:prefLabel "text"@en ;
+    skos:definition "A content type that consists of content expressed through a form of notation for language intended to be perceived visually."@en ;
+    skos:scopeNote "All forms of language notation other than those intended to be perceived through touch are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/22>
+    a skos:Concept ;
+    skos:prefLabel "three-dimensional form"@en ;
+    skos:definition "A content type that consists of content expressed through a form or forms intended to be perceived visually in three-dimensions."@en ;
+    skos:scopeNote "Sculptures, models, naturally occurring objects and specimens, holograms, etc., are included. Excludes cartographic content intended to be perceived as a three-dimensional form. Excludes three-dimensional forms intended to be perceived through touch."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/23>
+    a skos:Concept ;
+    skos:prefLabel "three-dimensional moving image"@en ;
+    skos:definition "A content type that consists of content expressed through images intended to be perceived to be moving, and in three dimensions."@en ;
+    skos:scopeNote "Three-dimensional motion pictures using live action or animation, and stereoscopic, known as S-3D, video games, etc., are included. Three-dimensional moving images may or may not be accompanied by sound."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1264/24>
+    a skos:Concept ;
+    skos:prefLabel "two-dimensional moving image"@en ;
+    skos:definition "A content type that consists of content expressed through images intended to be perceived to be moving, and in two dimensions."@en ;
+    skos:scopeNote "Motion pictures using live action and/or animation, film and video recordings of performances, events, etc., other than those intended to be perceived in three dimensions, are included. Moving images may or may not be accompanied by sound."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1264> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1264> .
+
+<http://iflastandards.info/ns/isbdm/values/1275>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Extent of Unitary Structure value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has extent of unitary structure element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1275 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/2> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/3> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/4> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/5> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/6> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/7> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/8> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/9> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/10> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/11> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/12> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/13> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/14> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/15> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/16> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/17> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/18> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/19> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/20> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/21> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/22> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/1>
+    a skos:Concept ;
+    skos:prefLabel "activity card"@en ;
+    skos:definition "A unit of extent of unitary structure that is a card to be used as a basis for performing a specific activity."@en ;
+    skos:scopeNote "An activity card may be part of a set of cards, and usually embodies a text or a still image."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/2>
+    a skos:Concept ;
+    skos:prefLabel "coin"@en ;
+    skos:definition "A unit of extent of unitary structure that is an object that is a piece of metal stamped by government authority for use as money."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/3>
+    a skos:Concept ;
+    skos:prefLabel "collage"@en ;
+    skos:definition "A unit of extent of unitary structure that is a sheet on which is affixed paper, textiles, or other two-dimensional materials."@en ;
+    skos:scopeNote "A collage usually embodies a still image."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/4>
+    a skos:Concept ;
+    skos:prefLabel "diorama"@en ;
+    skos:definition "A unit of extent of unitary structure that is an object in which miniature scenery, figurines, and other components are placed in front of a background sheet to embody a three-dimensional form."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/5>
+    a skos:Concept ;
+    skos:prefLabel "exhibit"@en ;
+    skos:definition "A unit of extent of unitary structure that is an object ithat consists of other objects gathered together for display."@en ;
+    skos:scopeNote "An exhibit may include display cases, captions, and panels that give information about the gathered objects."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/6>
+    a skos:Concept ;
+    skos:prefLabel "flash card"@en ;
+    skos:definition "A unit of extent of unitary structure that is a card that is used for rapid display as an aid to learning."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/7>
+    a skos:Concept ;
+    skos:prefLabel "game"@en ;
+    skos:definition "A unit of extent of unitary structure that is an object that consists of a group of other objects that are manipulated according to a set of rules for purposes of education, entertainment, or therapy."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/8>
+    a skos:Concept ;
+    skos:prefLabel "globe"@en ;
+    skos:definition "A unit of extent of unitary structure that is an object that is a sphere."@en ;
+    skos:scopeNote "A globe embodies a cartographic image on its surface."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/9>
+    a skos:Concept ;
+    skos:prefLabel "jigsaw puzzle"@en ;
+    skos:definition "A unit of extent of unitary structure that is a sheet that is cut into interlocking shapes for reassembly."@en ;
+    skos:scopeNote "A jigsaw puzzle usually embodies a still image."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/10>
+    a skos:Concept ;
+    skos:prefLabel "medal"@en ;
+    skos:definition "A unit of extent of unitary structure that is an object that is a piece of metal that is used to commemorate something."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/11>
+    a skos:Concept ;
+    skos:prefLabel "mock-up"@en ;
+    skos:definition "A unit of extent of unitary structure that is an object that is a scaled-down representation of a part of another object that may be modified for training or analysis to emphasize a particular part or function."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/12>
+    a skos:Concept ;
+    skos:prefLabel "model"@en ;
+    skos:definition "A unit of extent of unitary structure that is an object that is a scaled-down representation of another object."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/13>
+    a skos:Concept ;
+    skos:prefLabel "painting"@en ;
+    skos:definition "A unit of extent of unitary structure that is a sheet on which pigment is applied by hand."@en ;
+    skos:scopeNote "A painting embodies a still image."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/14>
+    a skos:Concept ;
+    skos:prefLabel "piece"@en ;
+    skos:definition "A unit of extent of unitary structure that is a sheet or object that is intended for manipulation as a component of a game or puzzle."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/15>
+    a skos:Concept ;
+    skos:prefLabel "postcard"@en ;
+    skos:definition "A unit of extent of unitary structure that is a card that is used for sending a message without an envelope via a mail service."@en ;
+    skos:scopeNote "A postcard may embody a text or a still image."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/16>
+    a skos:Concept ;
+    skos:prefLabel "poster"@en ;
+    skos:definition "A unit of extent of unitary structure that is a sheet that is used to publicize an event, product, or service, or as a decorative wall hanging."@en ;
+    skos:scopeNote "A poster may embody a text or a still image"@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/17>
+    a skos:Concept ;
+    skos:prefLabel "print"@en ;
+    skos:definition "A unit of extent of unitary structure that is a sheet that is used for a high-quality reproduction."@en ;
+    skos:scopeNote "A print embodies a still image."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/18>
+    a skos:Concept ;
+    skos:prefLabel "sculpture"@en ;
+    skos:definition "A unit of extent of unitary structure that is an object made of material that is worked into a shape."@en ;
+    skos:scopeNote "A sculpture embodies a three-dimensional image."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/19>
+    a skos:Concept ;
+    skos:prefLabel "specimen"@en ;
+    skos:definition "A unit of extent of unitary structure that is an object tthat is intended to be representative of a larger group of similar objects."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/20>
+    a skos:Concept ;
+    skos:prefLabel "study print"@en ;
+    skos:definition "A unit of extent of unitary structure that is a sheet that is used for education."@en ;
+    skos:scopeNote "A study print embodies a still image that may be augmented with a text."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/21>
+    a skos:Concept ;
+    skos:prefLabel "toy"@en ;
+    skos:definition "A unit of extent of unitary structure that is an object that is intended for education, entertainment, or stimulation through play."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1275/22>
+    a skos:Concept ;
+    skos:prefLabel "wall chart"@en ;
+    skos:definition "A unit of extent of unitary structure that is a sheet that is intended for display on a wall."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1275> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1275> .
+
+<http://iflastandards.info/ns/isbdm/values/1278>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Extent of Aggregated Content value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has extent of aggregated content element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1278 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/2> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/3> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/4> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/5> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/6> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/7> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/8> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/9> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/10> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/11> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/12> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/13> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/14> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/15> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/16> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/17> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/18> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/19> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/1>
+    a skos:Concept ;
+    skos:prefLabel "chart"@en ;
+    skos:definition "A unit of extent of aggregated content that is a still image that is a representation of data in graphic or tabular form."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/2>
+    a skos:Concept ;
+    skos:prefLabel "diagram"@en ;
+    skos:definition "A unit of extent of aggregated content that is a still image that is a representation of numeric data, or of an action or process."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/3>
+    a skos:Concept ;
+    skos:prefLabel "drawing"@en ;
+    skos:definition "A unit of extent of aggregated content that is a still image that is composed of lines that represent the delineation of form."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/4>
+    a skos:Concept ;
+    skos:prefLabel "icon"@en ;
+    skos:definition "A unit of extent of aggregated content that is a still image that portrays a sacred entity and that is itself regarded as sacred."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/5>
+    a skos:Concept ;
+    skos:prefLabel "map"@en ;
+    skos:definition "A unit of extent of aggregated content that is a cartographic image that represents an area on the surface of the earth, another celestial body, or an imaginary place."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/6>
+    a skos:Concept ;
+    skos:prefLabel "part"@en ;
+    skos:definition "A unit of extent of aggregated content that is notated music."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/7>
+    a skos:Concept ;
+    skos:prefLabel "performed dance"@en ;
+    skos:definition "A unit of extent of aggregated content that is performed movement that is recorded in a live performance."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/8>
+    a skos:Concept ;
+    skos:prefLabel "performed song"@en ;
+    skos:definition "A unit of extent of aggregated content that is performed music that is recorded in a live performance."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/9>
+    a skos:Concept ;
+    skos:prefLabel "photograph"@en ;
+    skos:definition "A unit of extent of aggregated content that is a still image that is captured by a lens."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/10>
+    a skos:Concept ;
+    skos:prefLabel "profile"@en ;
+    skos:definition "A unit of extent of aggregated content that is a cartographic image."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/11>
+    a skos:Concept ;
+    skos:prefLabel "radiograph"@en ;
+    skos:definition "A unit of extent of aggregated content that is a still image produced by radiation."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/12>
+    a skos:Concept ;
+    skos:prefLabel "recorded song"@en ;
+    skos:definition "A unit of extent of aggregated content that is performed music that is recorded in a studio."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/13>
+    a skos:Concept ;
+    skos:prefLabel "remote-sensing image"@en ;
+    skos:definition "A unit of extent of aggregated content that is a cartographic image that is captured by a remote-sensing instrument."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/14>
+    a skos:Concept ;
+    skos:prefLabel "score"@en ;
+    skos:definition "A unit of extent of aggregated content that is notated music."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/15>
+    a skos:Concept ;
+    skos:prefLabel "section"@en ;
+    skos:definition "A unit of extent of aggregated content that is a cartographic image that represents a slice through the surface of the earth or some other celestial body."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/16>
+    a skos:Concept ;
+    skos:prefLabel "spoken text"@en ;
+    skos:definition "A unit of extent of aggregated content that is spoken word that is a recitation of a text."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/17>
+    a skos:Concept ;
+    skos:prefLabel "technical drawing"@en ;
+    skos:definition "A unit of extent of aggregated content that is a still image that represents a cross section of an object or part of an object for use in an engineering or other technical context."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/18>
+    a skos:Concept ;
+    skos:prefLabel "view"@en ;
+    skos:definition "A unit of extent of aggregated content that is a still image that represents a landscape from an oblique point of view."@en ;
+    skos:scopeNote "A bird's-eye view, panorama, panoramic drawing, worm's-eye view, etc., are included."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1278/19>
+    a skos:Concept ;
+    skos:prefLabel "vocal score"@en ;
+    skos:definition "A unit of extent of aggregated content that is notated music."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1278> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1278> .
+
+<http://iflastandards.info/ns/isbdm/values/1283>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Regional Encoding value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has regional encoding element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1283 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/2> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/3> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/4> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/5> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/6> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/7> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/8> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/9> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/10> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/11> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/12> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/13> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/14> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/15> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/1>
+    a skos:Concept ;
+    skos:prefLabel "all regions"@en ;
+    skos:definition "A regional encoding for a videodisc or video game carrier that indicates that playback is permitted on devices worldwide."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/2>
+    a skos:Concept ;
+    skos:prefLabel "Region 1"@en ;
+    skos:definition "A regional encoding for a DVD videodisc encoded for playback by devices configured to decode it in the United States, Canada, Bermuda, and U.S. territories."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/3>
+    a skos:Concept ;
+    skos:prefLabel "Region 2"@en ;
+    skos:definition "A regional encoding for a DVD videodisc encoded for playback by devices configured to decode it in Japan, Europe, South Africa, and the Middle East, including Egypt."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/4>
+    a skos:Concept ;
+    skos:prefLabel "Region 3"@en ;
+    skos:definition "A regional encoding for a DVD videodisc encoded for playback by devices configured to decode it in Southeast Asia and East Asia, including Hong Kong."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/5>
+    a skos:Concept ;
+    skos:prefLabel "Region 4"@en ;
+    skos:definition "A regional encoding for a DVD videodisc encoded for playback by devices configured to decode it in Australia, New Zealand, Pacific Islands, Central America, South America, and the Caribbean."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/6>
+    a skos:Concept ;
+    skos:prefLabel "Region 5"@en ;
+    skos:definition "A regional encoding for a DVD videodisc encoded for playback by devices configured to decode it in Eastern Europe, Baltic States, Russia, Central and South Asia, Indian subcontinent, Africa, North Korea, and Mongolia."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/7>
+    a skos:Concept ;
+    skos:prefLabel "Region 6"@en ;
+    skos:definition "A regional encoding for a DVD videodisc encoded for playback by devices configured to decode it in China."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/8>
+    a skos:Concept ;
+    skos:prefLabel "Region 7"@en ;
+    skos:definition "A regional encoding for a DVD videodisc encoded for playback by devices configured to decode it for special uses, such as playing protected copies sent to film industry professionals or to the media."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/9>
+    a skos:Concept ;
+    skos:prefLabel "Region 8"@en ;
+    skos:definition "A regional encoding for a DVD videodisc encoded for playback by devices configured to decode it in international venues such as aircraft, cruise ships, spacecraft, etc."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/10>
+    a skos:Concept ;
+    skos:prefLabel "Region A"@en ;
+    skos:definition "A regional encoding for a Blu-ray videodisc encoded for playback by devices configured to decode it in North America, Central America, South America, Japan, North Korea, South Korea, Taiwan, Hong Kong, and Southeast Asia."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/11>
+    a skos:Concept ;
+    skos:prefLabel "Region B"@en ;
+    skos:definition "A regional encoding for a Blu-ray videodisc encoded for playback by devices configured to decode it in Europe, Greenland, French territories, Middle East, Africa, Australia, and New Zealand."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/12>
+    a skos:Concept ;
+    skos:prefLabel "Region C (Blu-ray)"@en ;
+    skos:definition "A regional encoding for a Blu-ray videodisc encoded for playback by devices configured to decode it in India, Nepal, mainland China, Russia, Central Asia, and South Asia."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/13>
+    a skos:Concept ;
+    skos:prefLabel "Region C (video game)"@en ;
+    skos:definition "A regional encoding for a video game carrier encoded for playback by devices configured to decode it in China."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/14>
+    a skos:Concept ;
+    skos:prefLabel "Region J"@en ;
+    skos:definition "A regional encoding for a video game carrier encoded for playback by devices configured to decode it in Japan, South Korea, Taiwan, Hong Kong, Macau, and Southeast Asia."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1283/15>
+    a skos:Concept ;
+    skos:prefLabel "Region U/C"@en ;
+    skos:definition "A regional encoding for a video game carrier encoded for playback by devices configured to decode it in the United States, Canada, Mexico, and South America."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1283> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1283> .
+
+<http://iflastandards.info/ns/isbdm/values/1285>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Designation of Sound Channels value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has designation of number of sound channels element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1285 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1285/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1285/2> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1285/3> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1285/4> .
+
+<http://iflastandards.info/ns/isbdm/values/1285/1>
+    a skos:Concept ;
+    skos:prefLabel "mono"@en ;
+    skos:definition "A designation of sound channels that is a single channel for monophonic sound."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1285> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1285> .
+
+<http://iflastandards.info/ns/isbdm/values/1285/2>
+    a skos:Concept ;
+    skos:prefLabel "quadraphonic"@en ;
+    skos:definition "A designation of sound channels that is four channels for quadraphonic sound."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1285> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1285> .
+
+<http://iflastandards.info/ns/isbdm/values/1285/3>
+    a skos:Concept ;
+    skos:prefLabel "stereo"@en ;
+    skos:definition "A designation of sound channels that is two channels for stereophonic sound."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1285> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1285> .
+
+<http://iflastandards.info/ns/isbdm/values/1285/4>
+    a skos:Concept ;
+    skos:prefLabel "surround"@en ;
+    skos:definition "A designation of sound channels that is more than four channels for surround sound."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1285> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1285> .
+
+<http://iflastandards.info/ns/isbdm/values/1288>
+    a skos:ConceptScheme ;
+    dct:title "ISBDM Layout of Embodied Content value vocabulary"@en ;
+    dct:description "This value vocabulary is a source of values for a has layout of embodied content element."@en ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
+    rdfs:seeAlso isbdm:P1288 ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1288/1> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1288/2> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1288/3> ;
+    skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1288/4> .
+
+<http://iflastandards.info/ns/isbdm/values/1288/1>
+    a skos:Concept ;
+    skos:prefLabel "columns"@en ;
+    skos:definition "A layout of embodied content where content is arranged in two or more vertical sections on a page, separated by vertical gutters."@en ;
+    skos:scopeNote "This value applies to a manifestation that is a card, sheet, or volume."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1288> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1288> .
+
+<http://iflastandards.info/ns/isbdm/values/1288/2>
+    a skos:Concept ;
+    skos:prefLabel "frames"@en ;
+    skos:definition "A layout of embodied content where content is arranged in two or more blockes on a page, separated by horizontal or vertical gutters."@en ;
+    skos:scopeNote "This value applies to a manifestation that is an aperture card, card, film roll, filmslip, filmstrip, filmstrip cartridge, microfiche, microfiche cassette, microfilm cartridge, microfilm cassette, microfilm reel, microfilm roll, microfilm slip, microopaque, sheet, stereograph disc, or volume."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1288> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1288> .
+
+<http://iflastandards.info/ns/isbdm/values/1288/3>
+    a skos:Concept ;
+    skos:prefLabel "pages"@en ;
+    skos:definition "A layout of embodied content where content is embodied in both sides of a leaf or sheet."@en ;
+    skos:scopeNote "This value applies to a manifestation that is a card, sheet, or volume."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1288> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1288> .
+
+<http://iflastandards.info/ns/isbdm/values/1288/4>
+    a skos:Concept ;
+    skos:prefLabel "tête-bêche"@en ;
+    skos:definition "A layout of embodied content that is two sets of content embodied in a volume where the sets are rotated 180° relative to each other so that one set is accessed from the front of the binding and the other from the back."@en ;
+    skos:scopeNote "This value applies to a manifestation that is a volume."@en ;
+    skos:inScheme <http://iflastandards.info/ns/isbdm/values/1288> ;
+    skos:topConceptOf <http://iflastandards.info/ns/isbdm/values/1288> .

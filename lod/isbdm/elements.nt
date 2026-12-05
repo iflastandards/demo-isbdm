@@ -1,0 +1,1199 @@
+<http://iflastandards.info/ns/isbdm/elements/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://iflastandards.info/ns/isbdm/elements/> <http://purl.org/dc/terms/title> "ISBD for Manifestation: elements"@en .
+<http://iflastandards.info/ns/isbdm/elements/> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/elements/> <http://www.w3.org/2004/02/skos/core#editorialNote> "Demonstration. Generated from the Markdown of ISBD for Manifestation (September 2025). The URIs are provisional until the ISBD Review Group agrees them."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1001> <http://www.w3.org/2000/01/rdf-schema#label> "has work associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1001> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a work."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1001> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1001> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E2> .
+<http://iflastandards.info/ns/isbdm/elements/P1001> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1291> .
+<http://iflastandards.info/ns/isbdm/elements/P1001> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1001> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1001> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1002> <http://www.w3.org/2000/01/rdf-schema#label> "has expression associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1002> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an expression."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1002> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1002> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E3> .
+<http://iflastandards.info/ns/isbdm/elements/P1002> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1291> .
+<http://iflastandards.info/ns/isbdm/elements/P1002> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1002> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1002> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1003> <http://www.w3.org/2000/01/rdf-schema#label> "has manifestation associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1003> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1003> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1003> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1003> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1291> .
+<http://iflastandards.info/ns/isbdm/elements/P1003> <http://www.w3.org/2002/07/owl#inverseOf> <http://iflastandards.info/ns/isbdm/elements/P1003> .
+<http://iflastandards.info/ns/isbdm/elements/P1003> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1003> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1003> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1004> <http://www.w3.org/2000/01/rdf-schema#label> "has item associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1004> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an item."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1004> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1004> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E5> .
+<http://iflastandards.info/ns/isbdm/elements/P1004> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1291> .
+<http://iflastandards.info/ns/isbdm/elements/P1004> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1004> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1004> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1005> <http://www.w3.org/2000/01/rdf-schema#label> "has agent associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1005> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an agent."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1005> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1005> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E6> .
+<http://iflastandards.info/ns/isbdm/elements/P1005> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1291> .
+<http://iflastandards.info/ns/isbdm/elements/P1005> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1005> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1005> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1006> <http://www.w3.org/2000/01/rdf-schema#label> "has person associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1006> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a person."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1006> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1006> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E7> .
+<http://iflastandards.info/ns/isbdm/elements/P1006> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1005> .
+<http://iflastandards.info/ns/isbdm/elements/P1006> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1006> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1006> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1007> <http://www.w3.org/2000/01/rdf-schema#label> "has collective agent associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1007> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a collective agent."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1007> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes a corporate body, a family, and a government."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1007> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1007> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E8> .
+<http://iflastandards.info/ns/isbdm/elements/P1007> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1005> .
+<http://iflastandards.info/ns/isbdm/elements/P1007> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1007> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1007> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1008> <http://www.w3.org/2000/01/rdf-schema#label> "has nomen associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1008> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1008> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1008> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1008> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1291> .
+<http://iflastandards.info/ns/isbdm/elements/P1008> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1008> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1008> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1009> <http://www.w3.org/2000/01/rdf-schema#label> "has place associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1009> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a place."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1009> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1009> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E10> .
+<http://iflastandards.info/ns/isbdm/elements/P1009> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1291> .
+<http://iflastandards.info/ns/isbdm/elements/P1009> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1009> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1009> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1010> <http://www.w3.org/2000/01/rdf-schema#label> "has time-span associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1010> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a time-span."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1010> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1010> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E11> .
+<http://iflastandards.info/ns/isbdm/elements/P1010> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1291> .
+<http://iflastandards.info/ns/isbdm/elements/P1010> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1010> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1010> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1011> <http://www.w3.org/2000/01/rdf-schema#label> "has item that exemplifies manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1011> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an item that reflects the characteristics of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1011> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1011> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E5> .
+<http://iflastandards.info/ns/isbdm/elements/P1011> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1004> .
+<http://iflastandards.info/ns/isbdm/elements/P1011> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1011> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1011> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1012> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1012> <http://www.w3.org/2000/01/rdf-schema#label> "has expression embodied in manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1012> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an expression that is carried by the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1012> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1012> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E3> .
+<http://iflastandards.info/ns/isbdm/elements/P1012> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1002> .
+<http://iflastandards.info/ns/isbdm/elements/P1012> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1012> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1012> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1013> <http://www.w3.org/2000/01/rdf-schema#label> "has sub-unit"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1013> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation that is a physical or logical part of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1013> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1013> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1013> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1003> .
+<http://iflastandards.info/ns/isbdm/elements/P1013> <http://www.w3.org/2002/07/owl#inverseOf> <http://iflastandards.info/ns/isbdm/elements/P1014> .
+<http://iflastandards.info/ns/isbdm/elements/P1013> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1013> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1013> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1014> <http://www.w3.org/2000/01/rdf-schema#label> "has super-unit"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1014> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation that is the physical or logical whole of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1014> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1014> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1014> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1003> .
+<http://iflastandards.info/ns/isbdm/elements/P1014> <http://www.w3.org/2002/07/owl#inverseOf> <http://iflastandards.info/ns/isbdm/elements/P1013> .
+<http://iflastandards.info/ns/isbdm/elements/P1014> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1014> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1014> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1015> <http://www.w3.org/2000/01/rdf-schema#label> "has manifestation reproduced by manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1015> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation that exists previously and whose content is carried by the new manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1015> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1015> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1015> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1003> .
+<http://iflastandards.info/ns/isbdm/elements/P1015> <http://www.w3.org/2002/07/owl#inverseOf> <http://iflastandards.info/ns/isbdm/elements/P1016> .
+<http://iflastandards.info/ns/isbdm/elements/P1015> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1015> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1015> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1016> <http://www.w3.org/2000/01/rdf-schema#label> "has manifestation that reproduces manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1016> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation that is created subsequently and which carries the content of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1016> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1016> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1016> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1003> .
+<http://iflastandards.info/ns/isbdm/elements/P1016> <http://www.w3.org/2002/07/owl#inverseOf> <http://iflastandards.info/ns/isbdm/elements/P1015> .
+<http://iflastandards.info/ns/isbdm/elements/P1016> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1016> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1016> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1017> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1017> <http://www.w3.org/2000/01/rdf-schema#label> "has item reproduced by manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1017> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an item that exemplifies a previous manifestation and whose content is carried by the new manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1017> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to an item that has been modified."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1017> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1017> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E5> .
+<http://iflastandards.info/ns/isbdm/elements/P1017> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1004> .
+<http://iflastandards.info/ns/isbdm/elements/P1017> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1017> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1017> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1018> <http://www.w3.org/2000/01/rdf-schema#label> "has alternate manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1018> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation that carries the same content and is published or produced at the same time as a distinct manifestation with different characteristics."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1018> <http://www.w3.org/2004/02/skos/core#scopeNote> "Different characteristics include the category of carrier and publisher agent."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1018> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1018> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1018> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1003> .
+<http://iflastandards.info/ns/isbdm/elements/P1018> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1018> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1018> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1019> <http://www.w3.org/2000/01/rdf-schema#label> "has creator agent of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1019> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an agent who is responsible for its manufacture, production, or publication."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1019> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1019> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E6> .
+<http://iflastandards.info/ns/isbdm/elements/P1019> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1005> .
+<http://iflastandards.info/ns/isbdm/elements/P1019> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1019> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1019> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1020> <http://www.w3.org/2000/01/rdf-schema#label> "has manufacturer agent"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1020> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an agent who is responsible for its creation by using a mechanical process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1020> <http://www.w3.org/2004/02/skos/core#scopeNote> "A mechanical process includes a printing or digital manufacturing process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1020> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1020> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E6> .
+<http://iflastandards.info/ns/isbdm/elements/P1020> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1019> .
+<http://iflastandards.info/ns/isbdm/elements/P1020> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1020> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1020> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1021> <http://www.w3.org/2000/01/rdf-schema#label> "has distributor agent"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1021> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an agent who is responsible for its distribution."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1021> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes distribution by bookselling."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1021> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1021> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E6> .
+<http://iflastandards.info/ns/isbdm/elements/P1021> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1005> .
+<http://iflastandards.info/ns/isbdm/elements/P1021> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1021> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1021> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1022> <http://www.w3.org/2000/01/rdf-schema#label> "has category of carrier"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1022> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a grouping that is based on a combination of the type of intermediation device required to access the content, the housing format, and the storage medium format of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1022> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1022> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1263> .
+<http://iflastandards.info/ns/isbdm/elements/P1022> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1022> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1022> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1023> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1023> <http://www.w3.org/2000/01/rdf-schema#label> "has extent of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1023> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is a quantification of the physical characteristics of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1023> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1023> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1023> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1023> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1023> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1024> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1024> <http://www.w3.org/2000/01/rdf-schema#label> "has intended audience of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1024> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a category of users for whom a manifestation is issued."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1024> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1024> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1263> .
+<http://iflastandards.info/ns/isbdm/elements/P1024> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1024> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1024> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1025> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1025> <http://www.w3.org/2000/01/rdf-schema#label> "has manifestation statement"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1025> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a statement that appears in a manifestation to represent aspects of itself."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1025> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1025> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1025> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1025> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1025> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1027> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1027> <http://www.w3.org/2000/01/rdf-schema#label> "has use rights"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1027> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to restrictions on access and usage that apply to all exemplars of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1027> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1027> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1027> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1027> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1028> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1028> <http://www.w3.org/2000/01/rdf-schema#label> "has manifestation statement of title and responsibility"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1028> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation statement that includes titles of the manifestation and the names, functions, and other details of agents who are responsible for the creation of works and expressions that are embodied in the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1028> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes titles proper and variant titles of the manifestation, and titles of works and expressions that are embodied in the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1028> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1028> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1028> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1025> .
+<http://iflastandards.info/ns/isbdm/elements/P1028> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1028> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1028> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1029> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1029> <http://www.w3.org/2000/01/rdf-schema#label> "has manifestation statement of edition"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1029> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation statement that indicates that the manifestation is a version of another manifestation, and the names, functions, and other details of agents who are responsible for the creation of works and expressions that are embodied in the version."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1029> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes editions and drafts, presentation and layout versions, and stages in the manufacture of another manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1029> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1029> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1029> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1025> .
+<http://iflastandards.info/ns/isbdm/elements/P1029> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1029> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1029> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1030> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1030> <http://www.w3.org/2000/01/rdf-schema#label> "has manifestation statement of publication, production, manufacture, or distribution"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1030> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation statement that includes dates and places of publication, production, manufacture, or distribution of the manifestation, and the names and functions of agents who are responsible for publication, production, manufacture, or distribution of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1030> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes roles of agents who are involved in any aspect of the creation and distribution of a manifestation. Creation roles include printing and other forms of mechanical reproduction. Distribution roles include bookselling and other forms of product retail. This element includes statements of copyright, license, or privilege."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1030> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1030> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1030> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1025> .
+<http://iflastandards.info/ns/isbdm/elements/P1030> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1030> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1030> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1031> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1031> <http://www.w3.org/2000/01/rdf-schema#label> "has manifestation statement of issue or iteration"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1031> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation statement that indicates that the manifestation embodies an issue, iteration, or unit of a diachronic work, and the names, functions, and other details of agents who are responsible for the creation of the diachronic work."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1031> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes a statement of the title, identifiers, and responsibility of the diachronic work and designations of the issue, iteration, or unit."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1031> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1031> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1031> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1025> .
+<http://iflastandards.info/ns/isbdm/elements/P1031> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1031> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1031> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1032> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1032> <http://www.w3.org/2000/01/rdf-schema#label> "has manifestation statement of category"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1032> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation statement that includes information that is relevant to specific categories to which the manifestation belongs."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1032> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1032> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1032> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1025> .
+<http://iflastandards.info/ns/isbdm/elements/P1032> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1032> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1032> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1034> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1034> <http://www.w3.org/2000/01/rdf-schema#label> "has manifestation statement of identifier and terms of availability"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1034> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a statement that includes identifiers of the manifestation and general information about obtaining items that exemplify the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1034> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes identifiers such as key titles, standard numbers, catalogue numbers, plate numbers, and chronological and numeric designations. Terms of availability include limitations on the number of exemplars, the cost, or an indication that there is no cost, of purchasing or borrowing an exemplar, and the categories of agent to whom the terms apply."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1034> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1034> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1034> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1025> .
+<http://iflastandards.info/ns/isbdm/elements/P1034> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1034> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1034> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1037> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1037> <http://www.w3.org/2000/01/rdf-schema#label> "has title of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1037> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is an uncontrolled label."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1037> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes a title proper, a variant title, a collective title, a common title, a compound title, and a title of a sub-unit."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1037> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1037> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1037> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1274> .
+<http://iflastandards.info/ns/isbdm/elements/P1037> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1037> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1037> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1038> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1038> <http://www.w3.org/2000/01/rdf-schema#label> "has title proper"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1038> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is a title of the manifestation that is selected for preference."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1038> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1038> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1038> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1037> .
+<http://iflastandards.info/ns/isbdm/elements/P1038> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1038> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1038> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1111> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1111> <http://www.w3.org/2000/01/rdf-schema#label> "has identifier of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1111> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is a designation that is assigned in an identifier system."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1111> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1111> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1111> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1274> .
+<http://iflastandards.info/ns/isbdm/elements/P1111> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1111> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1111> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1114> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1114> <http://www.w3.org/2000/01/rdf-schema#label> "has date of manufacture"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1114> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a time-span during which the manifestation is manufactured."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1114> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes manufacture by printing."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1114> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1114> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E11> .
+<http://iflastandards.info/ns/isbdm/elements/P1114> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1235> .
+<http://iflastandards.info/ns/isbdm/elements/P1114> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1114> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1114> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1116> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1116> <http://www.w3.org/2000/01/rdf-schema#label> "has chronological designation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1116> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is an identifier that represents a date or other timespan to indicate a position in a sequence of issues or iterations of a diachronic work."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1116> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies the expression of a diachronic work or an expression of an issue or iteration of a diachronic work."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1116> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1116> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1116> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1111> .
+<http://iflastandards.info/ns/isbdm/elements/P1116> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1116> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1116> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1117> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1117> <http://www.w3.org/2000/01/rdf-schema#label> "has numeric designation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1117> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is an identifier that includes numbers or alphabetic characters to indicate a position in a sequence of units of a multiple unit manifestation or of iterations of a diachronic work."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1117> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies the expression of a diachronic work or an expression of an issue or iteration of a diachronic work."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1117> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1117> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1117> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1111> .
+<http://iflastandards.info/ns/isbdm/elements/P1117> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1117> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1117> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1200> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1200> <http://www.w3.org/2000/01/rdf-schema#label> "has note on manifestation statement"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1200> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on manifestation that provides information about a manifestation statement that is transcribed from the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1200> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1200> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1200> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1207> .
+<http://iflastandards.info/ns/isbdm/elements/P1200> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1200> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1200> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1201> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1201> <http://www.w3.org/2000/01/rdf-schema#label> "has note on manifestation statement of edition"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1201> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on manifestation statement that provides information about a statement of edition that is transcribed from the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1201> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1201> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1201> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1200> .
+<http://iflastandards.info/ns/isbdm/elements/P1201> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1201> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1201> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1202> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1202> <http://www.w3.org/2000/01/rdf-schema#label> "has note on manifestation statement of identifier and terms of availability"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1202> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on manifestation statement that provides information about a statement of identifier and terms of availability that is transcribed from the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1202> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1202> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1202> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1200> .
+<http://iflastandards.info/ns/isbdm/elements/P1202> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1202> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1202> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1203> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1203> <http://www.w3.org/2000/01/rdf-schema#label> "has note on manifestation statement of publication, production, manufacture, or distribution"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1203> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on manifestation statement that provides information about a statement of publication, production, manufacture, or distribution that is transcribed from the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1203> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1203> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1203> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1200> .
+<http://iflastandards.info/ns/isbdm/elements/P1203> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1203> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1203> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1204> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1204> <http://www.w3.org/2000/01/rdf-schema#label> "has note on manifestation statement of issue or iteration"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1204> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on manifestation statement that provides information about a statement of issue or iteration that is transcribed from the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1204> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1204> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1204> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1200> .
+<http://iflastandards.info/ns/isbdm/elements/P1204> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1204> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1204> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1205> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1205> <http://www.w3.org/2000/01/rdf-schema#label> "has note on manifestation statement of category"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1205> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on manifestation statement that provides information about a statement of specific category that is transcribed from the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1205> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1205> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1205> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1200> .
+<http://iflastandards.info/ns/isbdm/elements/P1205> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1205> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1205> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1206> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1206> <http://www.w3.org/2000/01/rdf-schema#label> "has note on manifestation statement of title and responsibility"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1206> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on manifestation statement that provides information about a statement of title and responsibility that is transcribed from the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1206> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1206> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1206> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1200> .
+<http://iflastandards.info/ns/isbdm/elements/P1206> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1206> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1206> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1207> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1207> <http://www.w3.org/2000/01/rdf-schema#label> "has note on manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1207> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to information about the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1207> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1207> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1207> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1207> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1207> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1208> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1208> <http://www.w3.org/2000/01/rdf-schema#label> "has date of distribution"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1208> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a time-span during which the manifestation is distributed."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1208> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes distribution by bookselling."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1208> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1208> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E11> .
+<http://iflastandards.info/ns/isbdm/elements/P1208> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1010> .
+<http://iflastandards.info/ns/isbdm/elements/P1208> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1208> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1208> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1209> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1209> <http://www.w3.org/2000/01/rdf-schema#label> "has date of production"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1209> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a time-span during which the manifestation is produced."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1209> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1209> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E11> .
+<http://iflastandards.info/ns/isbdm/elements/P1209> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1235> .
+<http://iflastandards.info/ns/isbdm/elements/P1209> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1209> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1209> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1210> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1210> <http://www.w3.org/2000/01/rdf-schema#label> "has date of publication"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1210> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a time-span during which the manifestation is published."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1210> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1210> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E11> .
+<http://iflastandards.info/ns/isbdm/elements/P1210> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1235> .
+<http://iflastandards.info/ns/isbdm/elements/P1210> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1210> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1210> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1211> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1211> <http://www.w3.org/2000/01/rdf-schema#label> "has place of distribution"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1211> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a place in which the manifestation is distributed."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1211> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes distribution by bookselling."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1211> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1211> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E10> .
+<http://iflastandards.info/ns/isbdm/elements/P1211> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1009> .
+<http://iflastandards.info/ns/isbdm/elements/P1211> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1211> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1211> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1212> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1212> <http://www.w3.org/2000/01/rdf-schema#label> "has place of production"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1212> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a place in which the manifestation is produced."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1212> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1212> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E10> .
+<http://iflastandards.info/ns/isbdm/elements/P1212> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1236> .
+<http://iflastandards.info/ns/isbdm/elements/P1212> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1212> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1212> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1213> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1213> <http://www.w3.org/2000/01/rdf-schema#label> "has place of publication"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1213> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a place in which the manifestation is published."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1213> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1213> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E10> .
+<http://iflastandards.info/ns/isbdm/elements/P1213> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1236> .
+<http://iflastandards.info/ns/isbdm/elements/P1213> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1213> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1213> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1214> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1214> <http://www.w3.org/2000/01/rdf-schema#label> "has place of manufacture"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1214> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a place in which the manifestation is manufactured."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1214> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes manufacture by printing."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1214> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1214> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E10> .
+<http://iflastandards.info/ns/isbdm/elements/P1214> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1236> .
+<http://iflastandards.info/ns/isbdm/elements/P1214> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1214> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1214> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1215> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1215> <http://www.w3.org/2000/01/rdf-schema#label> "has fingerprint"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1215> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is an identifier that is a sequence of characters that is derived from the text of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1215> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies text content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1215> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1215> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1215> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1111> .
+<http://iflastandards.info/ns/isbdm/elements/P1215> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1215> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1215> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1216> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1216> <http://www.w3.org/2000/01/rdf-schema#label> "has producer agent"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1216> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an agent who is responsible for its creation by using an artisanal or hand-made process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1216> <http://www.w3.org/2004/02/skos/core#scopeNote> "A hand-made process includes handwriting, drawing, or typing."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1216> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1216> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E6> .
+<http://iflastandards.info/ns/isbdm/elements/P1216> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1019> .
+<http://iflastandards.info/ns/isbdm/elements/P1216> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1216> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1216> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1217> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1217> <http://www.w3.org/2000/01/rdf-schema#label> "has publisher agent"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1217> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an agent who is responsible for organizing its creation by a mechanical process that is used by a manufacturer."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1217> <http://www.w3.org/2004/02/skos/core#scopeNote> "A mechanical process includes a printing or digital manufacturing process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1217> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1217> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E6> .
+<http://iflastandards.info/ns/isbdm/elements/P1217> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1019> .
+<http://iflastandards.info/ns/isbdm/elements/P1217> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1217> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1217> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1218> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1218> <http://www.w3.org/2000/01/rdf-schema#label> "has media type"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1218> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a grouping that is based on the type of intermediation device required to render, view, run, etc., the content of a manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1218> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1218> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1263> .
+<http://iflastandards.info/ns/isbdm/elements/P1218> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1218> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1218> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1219> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1219> <http://www.w3.org/2000/01/rdf-schema#label> "has note on category of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1219> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on manifestation that provides information about specific categories to which the manifestation belongs."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1219> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1219> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1219> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1207> .
+<http://iflastandards.info/ns/isbdm/elements/P1219> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1219> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1219> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1220> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1220> <http://www.w3.org/2000/01/rdf-schema#label> "has work embodied in manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1220> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a work that is carried by the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1220> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1220> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E2> .
+<http://iflastandards.info/ns/isbdm/elements/P1220> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1220> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1220> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1220> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1221> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1221> <http://www.w3.org/2000/01/rdf-schema#label> "has material"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1221> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is the kind of substance of which the manifestation is composed."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1221> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1221> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1221> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1221> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1221> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1222> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1222> <http://www.w3.org/2000/01/rdf-schema#label> "has base material"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1222> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to the kind of substance of which its underlying carrier is composed."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1222> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1222> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1221> .
+<http://iflastandards.info/ns/isbdm/elements/P1222> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1222> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1222> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1223> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1223> <http://www.w3.org/2000/01/rdf-schema#label> "has applied material"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1223> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to the kind of substance which is applied to its underlying carrier."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1223> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1223> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1221> .
+<http://iflastandards.info/ns/isbdm/elements/P1223> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1223> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1223> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1224> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1224> <http://www.w3.org/2000/01/rdf-schema#label> "has playing speed"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1224> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is the rate of movement of the carrier that is required to access dynamic content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1224> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies cartographic moving image, performed music, sounds, spoken word, three-dimensional moving image, two-dimensional moving image, and performed music content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1224> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1224> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1224> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1224> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1224> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1225> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1225> <http://www.w3.org/2000/01/rdf-schema#label> "has recording method"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1225> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is the method that is used to record content that is embodied in the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1225> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that is an audio disc that uses an analogue encoding."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1225> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1225> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1225> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1225> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1225> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1228> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1228> <http://www.w3.org/2000/01/rdf-schema#label> "has number of recording tracks"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1228> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of unit that is the number of distinct parallel streams of a single expression of performed music, sounds, or spoken word content that can be embodied in the unit."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1228> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that is an audio belt, audio cartridge, audio cylinder, audio disc, audio roll, audiocassette, or audio tape reel."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1228> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1228> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1276> .
+<http://iflastandards.info/ns/isbdm/elements/P1228> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1228> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1228> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1229> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1229> <http://www.w3.org/2000/01/rdf-schema#label> "has track configuration"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1229> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is the configuration of its tracks."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1229> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that is an audio tape reel or audiocassette."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1229> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1229> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1229> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1229> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1229> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1230> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1230> <http://www.w3.org/2000/01/rdf-schema#label> "has number of sound channels"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1230> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of embodied content that is the number of distinct parallel streams that embody a single expression of audio content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1230> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies performed music, sounds, or spoken word content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1230> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1230> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1277> .
+<http://iflastandards.info/ns/isbdm/elements/P1230> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1230> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1230> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1231> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1231> <http://www.w3.org/2000/01/rdf-schema#label> "has equalization"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1231> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is the method that is used to adjust the volume of different frequency bands in audio content that is embodied in the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1231> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies performed music, sounds, or spoken word content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1231> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1231> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1231> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1231> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1231> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1232> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1232> <http://www.w3.org/2000/01/rdf-schema#label> "has noise reduction"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1232> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is the process that is used to remove noise from audio content that is embodied in the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1232> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies performed music, sounds, or spoken word content in an analogue encoding."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1232> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1232> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1232> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1232> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1232> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1234> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1234> <http://www.w3.org/2000/01/rdf-schema#label> "has access point of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1234> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen of the manifestation that is constructed using a string encoding scheme in an authority file."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1234> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes an authorized and variant access point."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1234> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1234> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1234> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1274> .
+<http://iflastandards.info/ns/isbdm/elements/P1234> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1234> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1234> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1235> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1235> <http://www.w3.org/2000/01/rdf-schema#label> "has date of creation of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1235> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a time-span during which the manifestation is created."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1235> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1235> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E10> .
+<http://iflastandards.info/ns/isbdm/elements/P1235> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1010> .
+<http://iflastandards.info/ns/isbdm/elements/P1235> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1235> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1235> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1236> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1236> <http://www.w3.org/2000/01/rdf-schema#label> "has place of creation of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1236> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a place in which the manifestation is manufactured, produced, or published."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1236> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1236> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E10> .
+<http://iflastandards.info/ns/isbdm/elements/P1236> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1009> .
+<http://iflastandards.info/ns/isbdm/elements/P1236> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1236> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1236> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1237> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1237> <http://www.w3.org/2000/01/rdf-schema#label> "has dimensions"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1237> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of unit that is a set of measurements of the size of the unit"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1237> <http://www.w3.org/2004/02/skos/core#scopeNote> "Dimensions include height, width, and depth."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1237> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1237> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1276> .
+<http://iflastandards.info/ns/isbdm/elements/P1237> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1237> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1237> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1238> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1238> <http://www.w3.org/2000/01/rdf-schema#label> "has terms of availability"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1238> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a statement of how an exemplar of the manifestation may be obtained."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1238> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes limitations on the number of exemplars, the cost, or an indication that there is no cost, of purchasing or borrowing an exemplar, and the categories of agent to whom the terms apply."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1238> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1238> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1027> .
+<http://iflastandards.info/ns/isbdm/elements/P1238> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1238> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1238> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1239> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1239> <http://www.w3.org/2000/01/rdf-schema#label> "has frame alignment"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1239> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is the layout of frames that embody content in the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1239> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that is an aperture card, film cartridge, film cassette, film reel, film roll, film slip, filmstrip, filmstrip cartridge, microfilm cartridge, microfilm cassette, microfilm reel, microfilm roll, or microfilm slip."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1239> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1239> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1239> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1239> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1239> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1240> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1240> <http://www.w3.org/2000/01/rdf-schema#label> "has bibliographic format"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1240> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of unit that is the number of type-pages in each type-forme."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1240> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that is an older printed sheet or volume."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1240> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1240> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1276> .
+<http://iflastandards.info/ns/isbdm/elements/P1240> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1240> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1240> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1241> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1241> <http://www.w3.org/2000/01/rdf-schema#label> "has binding"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1241> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is the method of attaching more than one sheet to form a single unit."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1241> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that is a volume."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1241> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1241> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1241> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1241> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1241> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1242> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1242> <http://www.w3.org/2000/01/rdf-schema#label> "has physical characteristic"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1242> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a material or structural aspect of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1242> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1242> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1242> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1242> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1243> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1243> <http://www.w3.org/2000/01/rdf-schema#label> "has reduction ratio"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1243> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of embodied content that is the magnification factor that is required to view the content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1243> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies cartographic image, notated movement, notated music, still image, and text content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1243> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1243> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1277> .
+<http://iflastandards.info/ns/isbdm/elements/P1243> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1243> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1243> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1244> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1244> <http://www.w3.org/2000/01/rdf-schema#label> "has date of copyright of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1244> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a time-span during which the manifestation or its content is legally registered."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1244> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes the assignment of a phonogram, a license for an unpublished manifestation, or a privilege to print."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1244> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1244> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E11> .
+<http://iflastandards.info/ns/isbdm/elements/P1244> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1010> .
+<http://iflastandards.info/ns/isbdm/elements/P1244> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1244> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1244> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1245> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1245> <http://www.w3.org/2000/01/rdf-schema#label> "has variant title of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1245> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is a title of the manifestation that is not selected for preference."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1245> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1245> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1245> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1037> .
+<http://iflastandards.info/ns/isbdm/elements/P1245> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1245> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1245> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1246> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1246> <http://www.w3.org/2000/01/rdf-schema#label> "has creator person of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1246> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a person who is responsible for its manufacture, production, or publication."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1246> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1246> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E7> .
+<http://iflastandards.info/ns/isbdm/elements/P1246> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1019> .
+<http://iflastandards.info/ns/isbdm/elements/P1246> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1006> .
+<http://iflastandards.info/ns/isbdm/elements/P1246> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1246> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1246> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1247> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1247> <http://www.w3.org/2000/01/rdf-schema#label> "has manufacturer person"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1247> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a person who is responsible for its creation by using a mechanical process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1247> <http://www.w3.org/2004/02/skos/core#scopeNote> "A mechanical process includes a printing or digital manufacturing process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1247> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1247> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E7> .
+<http://iflastandards.info/ns/isbdm/elements/P1247> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1246> .
+<http://iflastandards.info/ns/isbdm/elements/P1247> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1020> .
+<http://iflastandards.info/ns/isbdm/elements/P1247> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1247> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1247> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1248> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1248> <http://www.w3.org/2000/01/rdf-schema#label> "has producer person"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1248> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a person who is responsible for its creation by using an artisanal or hand-made process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1248> <http://www.w3.org/2004/02/skos/core#scopeNote> "A hand-made process includes handwriting, drawing, or typing."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1248> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1248> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E7> .
+<http://iflastandards.info/ns/isbdm/elements/P1248> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1246> .
+<http://iflastandards.info/ns/isbdm/elements/P1248> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1216> .
+<http://iflastandards.info/ns/isbdm/elements/P1248> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1248> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1248> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1249> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1249> <http://www.w3.org/2000/01/rdf-schema#label> "has publisher person"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1249> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a person who is responsible for organizing its creation by a mechanical process that is used by a manufacturer."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1249> <http://www.w3.org/2004/02/skos/core#scopeNote> "A mechanical process includes a printing or digital manufacturing process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1249> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1249> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E7> .
+<http://iflastandards.info/ns/isbdm/elements/P1249> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1246> .
+<http://iflastandards.info/ns/isbdm/elements/P1249> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1217> .
+<http://iflastandards.info/ns/isbdm/elements/P1249> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1249> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1249> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1250> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1250> <http://www.w3.org/2000/01/rdf-schema#label> "has distributor person"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1250> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a person who is responsible for its distribution."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1250> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes distribution by bookselling."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1250> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1250> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E7> .
+<http://iflastandards.info/ns/isbdm/elements/P1250> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1006> .
+<http://iflastandards.info/ns/isbdm/elements/P1250> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1021> .
+<http://iflastandards.info/ns/isbdm/elements/P1250> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1250> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1250> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1251> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1251> <http://www.w3.org/2000/01/rdf-schema#label> "has creator collective agent of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1251> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a collective agent who is responsible for its manufacture, production, or publication."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1251> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1251> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E8> .
+<http://iflastandards.info/ns/isbdm/elements/P1251> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1007> .
+<http://iflastandards.info/ns/isbdm/elements/P1251> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1019> .
+<http://iflastandards.info/ns/isbdm/elements/P1251> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1251> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1251> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1252> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1252> <http://www.w3.org/2000/01/rdf-schema#label> "has manufacturer collective agent"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1252> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a collective agent who is responsible for its creation by using a mechanical process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1252> <http://www.w3.org/2004/02/skos/core#scopeNote> "A mechanical process includes a printing or digital manufacturing process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1252> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1252> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E8> .
+<http://iflastandards.info/ns/isbdm/elements/P1252> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1251> .
+<http://iflastandards.info/ns/isbdm/elements/P1252> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1020> .
+<http://iflastandards.info/ns/isbdm/elements/P1252> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1252> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1252> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1253> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1253> <http://www.w3.org/2000/01/rdf-schema#label> "has producer collective agent"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1253> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a collective agent who is responsible for its creation by using an artisanal or hand-made process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1253> <http://www.w3.org/2004/02/skos/core#scopeNote> "A hand-made process includes handwriting, drawing, or typing."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1253> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1253> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E8> .
+<http://iflastandards.info/ns/isbdm/elements/P1253> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1251> .
+<http://iflastandards.info/ns/isbdm/elements/P1253> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1216> .
+<http://iflastandards.info/ns/isbdm/elements/P1253> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1253> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1253> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1254> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1254> <http://www.w3.org/2000/01/rdf-schema#label> "has publisher collective agent"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1254> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a collective agent who is responsible for organizing its creation by a mechanical process that is used by a manufacturer."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1254> <http://www.w3.org/2004/02/skos/core#scopeNote> "A mechanical process includes a printing or digital manufacturing process."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1254> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1254> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E8> .
+<http://iflastandards.info/ns/isbdm/elements/P1254> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1251> .
+<http://iflastandards.info/ns/isbdm/elements/P1254> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1217> .
+<http://iflastandards.info/ns/isbdm/elements/P1254> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1254> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1254> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1255> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1255> <http://www.w3.org/2000/01/rdf-schema#label> "has distributor collective agent"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1255> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a collective agent who is responsible for its distribution."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1255> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes distribution by bookselling."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1255> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1255> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E8> .
+<http://iflastandards.info/ns/isbdm/elements/P1255> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1007> .
+<http://iflastandards.info/ns/isbdm/elements/P1255> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1021> .
+<http://iflastandards.info/ns/isbdm/elements/P1255> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1255> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1255> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1256> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1256> <http://www.w3.org/2000/01/rdf-schema#label> "has manufacturing process"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1256> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is a method that is used to create the items that exemplify the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1256> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1256> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1256> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1256> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1256> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1257> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1257> <http://www.w3.org/2000/01/rdf-schema#label> "has authorized access point of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1257> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is an access point of the manifestation that is selected for preference in an authority file."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1257> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1257> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1257> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1234> .
+<http://iflastandards.info/ns/isbdm/elements/P1257> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1257> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1257> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1258> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1258> <http://www.w3.org/2000/01/rdf-schema#label> "has variant access point of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1258> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is an access point of the manifestation that is not selected for preference in an authority file."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1258> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1258> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1258> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1234> .
+<http://iflastandards.info/ns/isbdm/elements/P1258> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1258> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1258> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1259> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1259> <http://www.w3.org/2000/01/rdf-schema#label> "has plate number"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1259> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is an identifier that is assigned by the publisher of the manifestation to the printing plates used in its manufacture."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1259> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies notated music content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1259> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1259> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1259> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1111> .
+<http://iflastandards.info/ns/isbdm/elements/P1259> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1259> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1259> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1260> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1260> <http://www.w3.org/2000/01/rdf-schema#label> "has publisher number"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1260> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is a catalogue number that is assigned by the publisher of the manifestation to identify notated music in product catalogues and lists."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1260> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies notated music content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1260> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1260> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1260> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1261> .
+<http://iflastandards.info/ns/isbdm/elements/P1260> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1260> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1260> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1261> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1261> <http://www.w3.org/2000/01/rdf-schema#label> "has catalogue number"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1261> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is an identifier that is assigned by the publisher of the manifestation for use in product catalogues and lists."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1261> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1261> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1261> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1111> .
+<http://iflastandards.info/ns/isbdm/elements/P1261> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1261> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1261> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1262> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1262> <http://www.w3.org/2000/01/rdf-schema#label> "has unitary structure"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1262> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is its composition in one or more physical or logical parts."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1262> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1262> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1262> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1262> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1262> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1263> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1263> <http://www.w3.org/2000/01/rdf-schema#label> "has category of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1263> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a grouping that is based on the common characteristics of a kind of manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1263> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1263> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1263> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1263> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1264> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1264> <http://www.w3.org/2000/01/rdf-schema#label> "has category of embodied content"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1264> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a grouping that is based on the type of content of an expression that is embodied in the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1264> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1264> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1263> .
+<http://iflastandards.info/ns/isbdm/elements/P1264> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1264> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1264> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1265> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1265> <http://www.w3.org/2000/01/rdf-schema#label> "has note on entity associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1265> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on manifestation that provides information about an entity that is related to the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1265> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1265> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1265> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1207> .
+<http://iflastandards.info/ns/isbdm/elements/P1265> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1265> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1265> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1266> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1266> <http://www.w3.org/2000/01/rdf-schema#label> "has note on agent associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1266> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on entity associated with manifestation that provides information about an agent who is related to the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1266> <http://www.w3.org/2004/02/skos/core#scopeNote> "An agent includes a person or a collective agent."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1266> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1266> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1266> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1265> .
+<http://iflastandards.info/ns/isbdm/elements/P1266> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1266> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1266> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1267> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1267> <http://www.w3.org/2000/01/rdf-schema#label> "has note on expression associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1267> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on entity associated with manifestation that provides information about an expression that is related to the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1267> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1267> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1267> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1265> .
+<http://iflastandards.info/ns/isbdm/elements/P1267> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1267> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1267> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1268> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1268> <http://www.w3.org/2000/01/rdf-schema#label> "has note on item associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1268> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on entity associated with manifestation that provides information about an item that is related to the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1268> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1268> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1268> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1265> .
+<http://iflastandards.info/ns/isbdm/elements/P1268> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1268> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1268> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1269> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1269> <http://www.w3.org/2000/01/rdf-schema#label> "has note on manifestation associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1269> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on entity associated with manifestation that provides information about a manifestation that is related to the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1269> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1269> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1269> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1265> .
+<http://iflastandards.info/ns/isbdm/elements/P1269> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1269> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1269> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1270> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1270> <http://www.w3.org/2000/01/rdf-schema#label> "has note on work associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1270> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on entity associated with manifestation that provides information about a work that is related to the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1270> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1270> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1270> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1265> .
+<http://iflastandards.info/ns/isbdm/elements/P1270> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1270> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1270> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1271> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1271> <http://www.w3.org/2000/01/rdf-schema#label> "has note on place associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1271> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on entity associated with manifestation that provides information about a place that is related to the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1271> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1271> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1271> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1265> .
+<http://iflastandards.info/ns/isbdm/elements/P1271> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1271> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1271> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1272> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1272> <http://www.w3.org/2000/01/rdf-schema#label> "has note on time-span associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1272> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on entity associated with manifestation that provides information about a time-span that is related to the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1272> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1272> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1272> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1265> .
+<http://iflastandards.info/ns/isbdm/elements/P1272> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1272> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1272> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1273> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1273> <http://www.w3.org/2000/01/rdf-schema#label> "has note on nomen associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1273> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on entity associated with manifestation that provides information about a nomen that is related to the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1273> <http://www.w3.org/2004/02/skos/core#scopeNote> "A nomen includes a title, access point, or identifier."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1273> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1273> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1273> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1265> .
+<http://iflastandards.info/ns/isbdm/elements/P1273> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1273> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1273> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1274> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1274> <http://www.w3.org/2000/01/rdf-schema#label> "has appellation of manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1274> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1274> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes a title, access point, or identifier of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1274> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1274> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1274> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1008> .
+<http://iflastandards.info/ns/isbdm/elements/P1274> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1274> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1274> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1275> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1275> <http://www.w3.org/2000/01/rdf-schema#label> "has extent of unitary structure"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1275> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of manifestation that is the number of sub-units of the same category of carrier of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1275> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that has sub-units."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1275> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1275> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1023> .
+<http://iflastandards.info/ns/isbdm/elements/P1275> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1275> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1275> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1276> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1276> <http://www.w3.org/2000/01/rdf-schema#label> "has extent of unit"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1276> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of manifestation that is a measurement of a component or characteristic of the manifestation or a sub-unit that is available to embody content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1276> <http://www.w3.org/2004/02/skos/core#scopeNote> "The measurement includes components or characteristics that do not embody content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1276> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1276> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1023> .
+<http://iflastandards.info/ns/isbdm/elements/P1276> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1276> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1276> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1277> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1277> <http://www.w3.org/2000/01/rdf-schema#label> "has extent of embodied content"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1277> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of manifestation that is a measurement of the layout of content that is embodied in the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1277> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1277> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1023> .
+<http://iflastandards.info/ns/isbdm/elements/P1277> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1277> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1277> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1278> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1278> <http://www.w3.org/2000/01/rdf-schema#label> "has extent of aggregated content"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1278> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of manifestation that is the number of expressions of the same kind that are embodied in the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1278> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that is an aggregate."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1278> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1278> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1023> .
+<http://iflastandards.info/ns/isbdm/elements/P1278> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1278> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1278> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1279> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1279> <http://www.w3.org/2000/01/rdf-schema#label> "has holding"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1279> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an item that is gathered into a collection."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1279> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that is a collection manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1279> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1279> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E5> .
+<http://iflastandards.info/ns/isbdm/elements/P1279> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1004> .
+<http://iflastandards.info/ns/isbdm/elements/P1279> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1279> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1279> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1280> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1280> <http://www.w3.org/2000/01/rdf-schema#label> "has manifestation statement of extent"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1280> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a manifestation statement that indicates a quantification of the physical characteristics of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1280> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element includes the extent of aggregated or embodied content and the extent of unit or unitary structure."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1280> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1280> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1280> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1025> .
+<http://iflastandards.info/ns/isbdm/elements/P1280> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1280> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1280> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1281> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1281> <http://www.w3.org/2000/01/rdf-schema#label> "has image resolution"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1281> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of embodied content that is the density of the smallest logical pictorial unit that is used to compose image content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1281> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies cartographic image, cartographic moving image, cartographic tactile image, cartographic tactile three-dimensional form, cartographic three-dimensional form, performed movement, still image, tactile image, tactile three-dimensional form, three-dimensional form, three-dimensional moving image, or two-dimensional moving image content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1281> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1281> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1277> .
+<http://iflastandards.info/ns/isbdm/elements/P1281> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1281> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1281> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1282> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1282> <http://www.w3.org/2000/01/rdf-schema#label> "has note on manifestation statement of extent"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1282> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on manifestation that provides information about a statement of extent that is transcribed from the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1282> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1282> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1282> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1200> .
+<http://iflastandards.info/ns/isbdm/elements/P1282> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1282> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1282> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1283> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1283> <http://www.w3.org/2000/01/rdf-schema#label> "has regional encoding"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1283> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is a designation that indicates that content that is embodied in the manifestation is encoded to restrict access to one or more regions of the world."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1283> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that is a videodisc."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1283> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1283> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1283> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1283> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1283> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1284> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1284> <http://www.w3.org/2000/01/rdf-schema#label> "has note on physical characteristic"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1284> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a note on manifestation that provides information about a material or structural aspect of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1284> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1284> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2000/01/rdf-schema#Literal> .
+<http://iflastandards.info/ns/isbdm/elements/P1284> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1207> .
+<http://iflastandards.info/ns/isbdm/elements/P1284> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1284> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1284> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1285> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1285> <http://www.w3.org/2000/01/rdf-schema#label> "has designation of number of sound channels"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1285> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of embodied content that is a standard configuration of distinct parallel streams that embody a single expression of audio content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1285> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies performed music, sounds, or spoken word content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1285> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1285> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1277> .
+<http://iflastandards.info/ns/isbdm/elements/P1285> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1285> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1285> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1286> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1286> <http://www.w3.org/2000/01/rdf-schema#label> "has uniform resource locator"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1286> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen that is an online address of the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1286> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that is an online resource."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1286> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1286> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1286> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1111> .
+<http://iflastandards.info/ns/isbdm/elements/P1286> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1286> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1286> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1287> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1287> <http://www.w3.org/2000/01/rdf-schema#label> "has playing time"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1287> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an extent of embodied content that is the duration of dynamic content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1287> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies cartographic moving image, performed music, sounds, spoken word, three-dimensional moving image, two-dimensional moving image, or performed music content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1287> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1287> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1277> .
+<http://iflastandards.info/ns/isbdm/elements/P1287> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1287> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1287> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1288> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1288> <http://www.w3.org/2000/01/rdf-schema#label> "has layout of embodied content"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1288> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a physical characteristic that is a designation that indicates the arrangement of content that is embodied in the manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1288> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies cartographic image, cartographic tactile image, notated movement, notated music, still image, tactile image, tactile notated movement, tactile notated music, or text content."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1288> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1288> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1288> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1288> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1288> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1289> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1289> <http://www.w3.org/2000/01/rdf-schema#label> "has encoding format"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1289> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a standard method for representing content that is embodied in a digital file."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1289> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that embodies digital content in an audio disc, audiocassette, audiotape reel, computer card, computer chip cartridge, computer disc, computer disc cartridge, computer tape cartridge, computer tape cassette, computer tape reel, online resource, soundtrack reel, video cartridge, videocassette, videodisc, or videotape reel."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1289> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1289> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1242> .
+<http://iflastandards.info/ns/isbdm/elements/P1289> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1289> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1289> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1290> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1290> <http://www.w3.org/2000/01/rdf-schema#label> "has location of collection"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1290> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a place where the manifestation is stored."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1290> <http://www.w3.org/2004/02/skos/core#scopeNote> "This element applies to a manifestation that is a collection manifestation."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1290> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1290> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E10> .
+<http://iflastandards.info/ns/isbdm/elements/P1290> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1009> .
+<http://iflastandards.info/ns/isbdm/elements/P1290> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1290> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1290> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1291> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1291> <http://www.w3.org/2000/01/rdf-schema#label> "has entity associated with manifestation"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1291> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to an entity."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1291> <http://www.w3.org/2004/02/skos/core#scopeNote> "An entity includes an instance of any entity with an authoritative definition."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1291> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1291> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1291> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1291> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1292> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1292> <http://www.w3.org/2000/01/rdf-schema#label> "is subject manifestation of"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1292> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a work that decribes it."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1292> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1292> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E2> .
+<http://iflastandards.info/ns/isbdm/elements/P1292> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1292> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1292> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1292> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1293> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<http://iflastandards.info/ns/isbdm/elements/P1293> <http://www.w3.org/2000/01/rdf-schema#label> "is reference source of"@en .
+<http://iflastandards.info/ns/isbdm/elements/P1293> <http://www.w3.org/2004/02/skos/core#definition> "Relates a manifestation to a nomen for which the manifestation provides evidence of usage."@en .
+<http://iflastandards.info/ns/isbdm/elements/P1293> <http://www.w3.org/2000/01/rdf-schema#domain> <http://iflastandards.info/ns/lrm/lrmer/E4> .
+<http://iflastandards.info/ns/isbdm/elements/P1293> <http://www.w3.org/2000/01/rdf-schema#range> <http://iflastandards.info/ns/lrm/lrmer/E9> .
+<http://iflastandards.info/ns/isbdm/elements/P1293> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://iflastandards.info/ns/isbdm/elements/P1008> .
+<http://iflastandards.info/ns/isbdm/elements/P1293> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://iflastandards.info/ns/isbdm/elements/> .
+<http://iflastandards.info/ns/isbdm/elements/P1293> <http://metadataregistry.org/uri/profile/regap/status> <http://metadataregistry.org/uri/RegStatus/1001> .
+<http://iflastandards.info/ns/isbdm/elements/P1293> <http://www.w3.org/2004/02/skos/core#editorialNote> "Provisional URI."@en .
