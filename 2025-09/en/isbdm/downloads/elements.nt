@@ -1,6 +1,6 @@
 <http://iflastandards.info/ns/isbdm/elements/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
 <http://iflastandards.info/ns/isbdm/elements/> <http://purl.org/dc/terms/title> "ISBD for Manifestation: elements"@en .
-<http://iflastandards.info/ns/isbdm/elements/> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.0" .
+<http://iflastandards.info/ns/isbdm/elements/> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
 <http://iflastandards.info/ns/isbdm/elements/> <http://www.w3.org/2004/02/skos/core#editorialNote> "Demonstration. Generated from the Markdown of ISBD for Manifestation (September 2025). The URIs are provisional until the ISBD Review Group agrees them."@en .
 <http://iflastandards.info/ns/isbdm/elements/P1001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
 <http://iflastandards.info/ns/isbdm/elements/P1001> <http://www.w3.org/2000/01/rdf-schema#label> "has work associated with manifestation"@en .

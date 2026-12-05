@@ -12,7 +12,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Category of Carrier value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has category of carrier element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1022 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1022/1> ;
@@ -406,7 +406,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Media Type value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has media type element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1218 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1218/1> ;
@@ -484,7 +484,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Bibliographic Format value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has bibliographic format element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1240 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1240/1> ;
@@ -612,7 +612,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Binding value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has binding element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1241 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1241/1> ;
@@ -718,7 +718,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Manufacturing Process value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has manufacturing process element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1256 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1256/1> ;
@@ -888,7 +888,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Unitary Structure value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has unitary structure element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1262 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1262/1> ;
@@ -912,7 +912,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Category of Content value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has category of embodied content element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1264 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1264/1> ;
@@ -1131,7 +1131,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Extent of Unitary Structure value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has extent of unitary structure element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1275 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1275/1> ;
@@ -1326,7 +1326,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Extent of Aggregated Content value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has extent of aggregated content element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1278 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1278/1> ;
@@ -1487,7 +1487,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Regional Encoding value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has regional encoding element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1283 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1283/1> ;
@@ -1615,7 +1615,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Designation of Sound Channels value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has designation of number of sound channels element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1285 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1285/1> ;
@@ -1655,7 +1655,7 @@
     a skos:ConceptScheme ;
     dct:title "ISBDM Layout of Embodied Content value vocabulary"@en ;
     dct:description "This value vocabulary is a source of values for a has layout of embodied content element."@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Provisional URIs. Concepts are numbered in the order of the vocabulary's table until they have identifiers of their own."@en ;
     rdfs:seeAlso isbdm:P1288 ;
     skos:hasTopConcept <http://iflastandards.info/ns/isbdm/values/1288/1> ;

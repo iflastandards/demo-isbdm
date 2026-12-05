@@ -11,7 +11,7 @@
 <http://iflastandards.info/ns/isbdm/elements/>
     a owl:Ontology ;
     dct:title "ISBD for Manifestation: elements"@en ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     skos:editorialNote "Demonstration. Generated from the Markdown of ISBD for Manifestation (September 2025). The URIs are provisional until the ISBD Review Group agrees them."@en .
 
 isbdm:P1001
