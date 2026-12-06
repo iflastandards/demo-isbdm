@@ -27,7 +27,10 @@ groups:
     about: About
   # Full-size diagrams are reached from the diagrams themselves.
   hidden: [images]
-  # In each group, these come first, in this order.
+  # In the menu, these groups are one link to their opening page, which lists their pages.
+  linkOnly: [examples]
+  # In each group, the section's opening page comes first, then pages with `order` in their front
+  # matter, then these types, in this order.
   typeOrder: [section, general, group, transcription, transcription-examples]
   # After the elements, these kinds of page follow in this order, each in order of title.
   restOrder: [vocabulary, scheme, example]
